@@ -3,10 +3,10 @@ Welcome to the FFImageLoading wiki!
   - [Fluent Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
 
 - **Android, iOS, Windows Phone**
-  - [Android API Specificities](https://github.com/molinch/FFImageLoading/wiki/Android-API)
-  - [Android sources](https://github.com/molinch/FFImageLoading/wiki/Android-API)
-  - [iOS sources](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
-  - [Windows sources](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
+  - [API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
+  - [Android Specificities](https://github.com/molinch/FFImageLoading/wiki/Android-API)
+  - [iOS Specificities](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
+  - [Windows Specificities](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
   - [Advanced usage](https://github.com/molinch/FFImageLoading/wiki/Android-Advanced)
 
 - **Xamarin.Forms**
