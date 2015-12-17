@@ -25,6 +25,7 @@ protected override void OnResume()
 }
 ```
 
+# Scroll high performances
 If you want to load many images in a scrollable list view or horizontal list view and you have performance issues while you fling. In our app with more than 1000 items in an horizontal list view it was the case. To solve it we used:
 ```C#
 
