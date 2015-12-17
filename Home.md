@@ -3,7 +3,7 @@ Welcome to the FFImageLoading wiki!
   - [Fluent Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
 
 - **Android, iOS, Windows Phone**
-  - [API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
+  - [Common API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
   - [Android Specificities](https://github.com/molinch/FFImageLoading/wiki/Android-API)
   - [iOS Specificities](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
   - [Windows Specificities](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
