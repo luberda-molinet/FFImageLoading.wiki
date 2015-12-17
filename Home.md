@@ -1,4 +1,5 @@
 Welcome to the FFImageLoading wiki!
+- **General**
 
 - **Android**
   - [Android API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
