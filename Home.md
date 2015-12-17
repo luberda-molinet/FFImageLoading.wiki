@@ -7,7 +7,7 @@ Welcome to the FFImageLoading wiki!
   - [Android Specificities](https://github.com/molinch/FFImageLoading/wiki/Android-API)
   - [iOS Specificities](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
   - [Windows Specificities](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
-  - [Advanced usage](https://github.com/molinch/FFImageLoading/wiki/Android-Advanced)
+  - [Advanced usage](https://github.com/molinch/FFImageLoading/wiki/Advanced-Usage)
 
 - **Xamarin.Forms**
   - [Xamarin.Forms API](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-API)
