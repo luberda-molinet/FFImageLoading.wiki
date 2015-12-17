@@ -25,8 +25,11 @@ ImageService.LoadUrl(urlToImage)
   // your code here...
 })
 ```
-Or if you need the dimensions and source: `Success(
+An overload exists to get dimensions and image source:
+```Success((size, loadingResult) => {})```
+The image source, of type [LoadingResult](https://github.com/molinch/FFImageLoading/blob/master/source/FFImageLoading.Common/Work/LoadingResult.cs), indicates if it was loaded from web, disk cache, memory cache, file, bundle, ...
 
+## Error
 ```C#
 .Error(exception =>
 {
@@ -34,9 +37,9 @@ Or if you need the dimensions and source: `Success(
 })
 .Into(_imageView);
 ```
-Note: these callback is also available with width and height. In this case the callback is an Action<int, int>.
 
-There is a third callback: when image loading process finished. Whatever the result this method will be called:
+## Process finished
+Finish callback is invoked when image loading process finished, whatever the result, success, failure or cancellation:
 ```C#
 ImageService.LoadUrl(urlToImage)
 .Finish(workScheduled =>
@@ -45,35 +48,54 @@ ImageService.LoadUrl(urlToImage)
 })
 .Into(_imageView);
 ```
+Argument workScheduled, of type [IScheduledWork](https://github.com/molinch/FFImageLoading/blob/master/source/FFImageLoading.Common/Work/IScheduledWork.cs), indicates if it succeeded, failed or was cancelled. 
 
-It is possible to define placeholders while image is loading or when an error occured
+# Placeholders
+It is possible to define placeholders while image is loading or when an error occured.
+
+## Loading
 ```C#
 ImageService.LoadUrl(urlToImage)
-.LoadingPlaceholder("loading.png") // by default placeholders load from file
-.ErrorPlaceholder("http://mydomain.com/error.png", ImageSource.Url) // but they can also load from a URL
+.LoadingPlaceholder("loading.png") // placeholder loaded from file
+.Into(_imageView);
+```
+By default placeholders are loaded from file but you can also specify the ImageSource (see below).
+
+## Error
+```C#
+ImageService.LoadUrl(urlToImage)
+.ErrorPlaceholder("http://mydomain.com/error.png", ImageSource.Url) // placeholder loaded from a URL
 .Into(_imageView);
 ```
 
-If your download failed, or something wrong happened you can automatically retry. Here if loading from the URL failed then we will try 3 more times with a 200ms interval between each trial.
+# Retry
+If your download failed, or something wrong happened, it can be automatically retried.
+
+In this example, if loading from the URL failed then it will try 3 more times with a 200ms interval between each trial:
 ```C#
 ImageService.LoadUrl(urlToImage)
 .Retry(3, 200)
 .Into(_imageView);
 ```
 
-If you want to downsample the image so it takes less memory then you can define your new width/height. Note: it will keep aspect ratio even if you give crazy values to width/height and it can only downscale.
+# Limit memory usage
+
+## Reduce image size
+Take advantage of `DownSample` to reduce memory usage from images. You can redefine width/height to the visible size. Users won't notice the difference but their phone memory will!
+Even though method allows two optional parameters you should only provide either width or height. Aspect ratio will be kept based on provided value.
 ```C#
-// you can only give one value since we keep aspect ratio
+// In this example height will be calculated to match width while keeping the same aspect ratio.
 ImageService.LoadUrl(urlToImage).DownSample(width: 150).Into(_imageView);
 ```
 
-Transformations are possible too:
+# Transformations
+Transformations allow a whole new range of possibilities. Crop an image on the fly, change its colors, make it rounded...
+[They are explained here.](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
+
+Example:
 ```C#
+// Image will have gray colors only.
 ImageService.LoadUrl(urlToImage)
-.Transform(new CropCircleTransformation())
 .Transform(new GrayscaleTransformation())
 .Into(imgDisplay);
 ```
-Original image, prior to transformation, is cached to disk. Transformed image is cached in memory.
-If the same image, with same transformations is requested then it will be loaded from memory.
-For more information about transformations open our sample project.
