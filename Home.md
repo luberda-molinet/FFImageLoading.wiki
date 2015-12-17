@@ -1,5 +1,6 @@
 Welcome to the FFImageLoading wiki!
 - **General**
+  - [Syntax](https://github.com/molinch/FFImageLoading/wiki/Syntax)
 
 - **Android**
   - [Android API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
