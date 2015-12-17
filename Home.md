@@ -1,6 +1,6 @@
 Welcome to the FFImageLoading wiki!
 - **General**
-  - [Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
+  - [Fluent Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
 - **Android**
   - [Android API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
   - [Android Advanced](https://github.com/molinch/FFImageLoading/wiki/Android-Advanced)
