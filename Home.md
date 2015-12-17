@@ -1,17 +1,17 @@
 Welcome to the FFImageLoading wiki!
 - **General**
   - [Fluent Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
-- **Android**
+
+- **Android, iOS, Windows Phone**
   - [Android API](https://github.com/molinch/FFImageLoading/wiki/Android-API)
-  - [Android Advanced](https://github.com/molinch/FFImageLoading/wiki/Android-Advanced)
-- **iOS**
   - [iOS API](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
-  - [iOS Advanced](https://github.com/molinch/FFImageLoading/wiki/iOS-Advanced)
-- **Windows**
   - [Windows API](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
-  - [Windows Advanced](https://github.com/molinch/FFImageLoading/wiki/Windows-Advanced)
+  - [Advanced usage](https://github.com/molinch/FFImageLoading/wiki/Android-Advanced)
+
 - **Xamarin.Forms**
   - [Xamarin.Forms API](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-API)
   - [Xamarin.Forms Advanced](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-Advanced)
+
 - **Transformations**
+  - [Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-API)
   - [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
