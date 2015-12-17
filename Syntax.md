@@ -1,0 +1,12 @@
+FFImageLoading uses a [Fluent](https://en.wikipedia.org/wiki/Fluent_interface#C.23) syntax to chain calls.
+
+Any request goes through ImageService.LoadFromXxx methods. These return a TaskParameter which offers the Fluent API. The TaskParameter can be configured until `Into` method is called.
+
+Example:
+```C#
+ImageService.LoadUrl("http://www.funchap.com/wp-content/uploads/2014/05/help-dog-picture.jpg")
+.LoadingPlaceholder("loading.png") // by default placeholders are loaded from file
+.ErrorPlaceholder("error.png")
+.Retry(3, 200)
+.Into(_imageView);
+```
