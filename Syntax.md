@@ -5,8 +5,10 @@ Any request goes through ImageService.LoadFromXxx methods. These return a TaskPa
 Example:
 ```C#
 ImageService.LoadUrl("http://www.funchap.com/wp-content/uploads/2014/05/help-dog-picture.jpg")
-.LoadingPlaceholder("loading.png") // by default placeholders are loaded from file
+.LoadingPlaceholder("loading.png")
 .ErrorPlaceholder("error.png")
 .Retry(3, 200)
 .Into(_imageView);
 ```
+
+For more information about the API visit the relevant pages.
