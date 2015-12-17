@@ -80,13 +80,21 @@ ImageService.LoadUrl(urlToImage)
 
 # Limit memory usage
 
-## Reduce image size
+## Reduce image dimensions
 Take advantage of `DownSample` to reduce memory usage from images. You can redefine width/height to the visible size. Users won't notice the difference but their phone memory will!
 Even though method allows two optional parameters you should only provide either width or height. Aspect ratio will be kept based on provided value.
 ```C#
 // In this example height will be calculated to match width while keeping the same aspect ratio.
 ImageService.LoadUrl(urlToImage).DownSample(width: 150).Into(_imageView);
 ```
+
+## Remove transparency
+The alpha channel contains the transparency information. Transparency causes images to consume twice more memory. If you don't need transparency, and hence want to save memory, use:
+```C#
+// In this example height will be calculated to match width while keeping the same aspect ratio.
+ImageService.LoadUrl(urlToImage).TransparencyChannel(false).Into(_imageView);
+```
+On Android transparency is disabled by default. This feature is not yet implemented on iOS or Windows Phone.
 
 # Transformations
 Transformations allow a whole new range of possibilities. Crop an image on the fly, change its colors, make it rounded...
