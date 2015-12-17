@@ -14,5 +14,5 @@ Welcome to the FFImageLoading wiki!
   - [Xamarin.Forms Advanced](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-Advanced)
 
 - **Transformations**
-  - [Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-API)
+  - [Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Transformations-Guide)
   - [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
