@@ -72,7 +72,7 @@ Images can be transformed when loading (original files won't be modified). To us
 - You can also create own transformations, guide here: [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
 
 #### Example:
-##### This transformation will transform source image to grayscale, circle-cropeed image
+##### This transformation will transform source image to grayscale, circle-cropped image
 ```C#
 var cachedImage = new CachedImage() {
 	HorizontalOptions = LayoutOptions.FillAndExpand,
@@ -96,17 +96,17 @@ Sets if fade animation on image loading should be enabled or disabled.
 
 # Methods
 ## Instance methods
-### `Cancel()`
+### Cancel()
 Cancels image loading.
-### `GetImageAsJPG(int quality, int desiredWidth = 0, int desiredHeight = 0)`
+### GetImageAsJPG(int quality, int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as JPG byte array.
-### `GetImageAsPNG(int quality, int desiredWidth = 0, int desiredHeight = 0)`
+### GetImageAsPNG(int quality, int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as PNG byte array.
 
 ## Static methods
-### `CachedImage.ClearCache(Cache.CacheType cacheType)`
+### CachedImage.ClearCache(Cache.CacheType cacheType)
 Clears the cache (`Memory`, `Disk`, `All`)
-### `CachedImage.InvalidateCache(string key, Cache.CacheType cacheType)`
+### CachedImage.InvalidateCache(string key, Cache.CacheType cacheType)
 Clears the cache for a specified entry (`Memory`, `Disk`, `All`). Could be an url or filename / file path.
 
 # Events
