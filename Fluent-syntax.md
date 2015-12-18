@@ -11,6 +11,6 @@ ImageService.LoadUrl("http://www.funchap.com/wp-content/uploads/2014/05/help-dog
 .Into(_imageView);
 ```
 
-ImageView on iOS is `UIImageView`, on Android `ImageViewAsync` (`ImageView` derivative) and Windows: `Image`
+ImageView on iOS is `UIImageView`, on Android: `ImageViewAsync` (`ImageView` derivative) and on Windows: `Image`
 
 For more information about the API visit the relevant pages.
