@@ -1,4 +1,4 @@
-FFImageLoading for Forms has a `CachedImage` - a direct `Image` class replacement. It's used just the same but it has some additional properties: 
+FFImageLoading for Forms has a `CachedImage` - a direct `Image` class replacement. It's used just the same but it has some additional properties.
 
 # Basic Example
 
@@ -35,6 +35,10 @@ var cachedImage = new CachedImage() {
 	</ContentPage.Content>
 </PFContentPage>
 ```
+
+## Demo
+https://github.com/molinch/FFImageLoading/tree/master/samples/ImageLoading.Forms.Sample/Shared
+
 # Properties
 ## Image Sources properties
 ### Source
@@ -45,49 +49,70 @@ ImageSource property. If set, a loading placeholder is shown while loading. It s
 ImageSource property. If set, if error occurs while loading image, an error placeholder is shown. It supports `UriImageSource`, `FileImageSource` and `StreamImageSource`.
 ## Image downloading properties
 ### RetryCount (`int`, default: `3`)
-TODO
+If image download failed, or something wrong happened, it can be automatically retried. Defines retries count.
 ### RetryDelay (`int`, default: `250`)
-TODO
+If image download failed, or something wrong happened, it can be automatically retried. Defines retry delay.
 ### CacheDuration (`Timespan `, default: `TimeSpan.FromDays(90)`)
-TODO
+Defines how long file cache of downloaded image is valid.
 ## Downsampling properties
 ### DownsampleWidth (`int`, default: `0`)
-TODO
+Resizes image to defined width in pixels (or DIP if `DownsampleUseDipUnits` property is set to `true`. If you set this property don't set `DownsampleHeight` as aspect ratio will be maintained.
 ### DownsampleHeight (`int`, default: `0`)
-TODO
+Resizes image to defined height in pixels (or DIP if `DownsampleUseDipUnits` property is set to `true`. If you set this property don't set `DownsampleWidth ` as aspect ratio will be maintained.
 ### DownsampleUseDipUnits (`bool`, default: `false`)
-TODO
+If set to `true`, `DownsampleWidth` and `DownsampleHeight` properties will use DIP units (device independent points).
 ### DownsampleToViewSize (`bool`, default: `false`)
-TODO
+If set to `true` image will resize to an image view size. Please note: this could not work on some layouts (eg. absolute layouts without `RequestWidth`/`RequestWidthHeight` specified). Algorithm for choosing size: First `View.Width`/`View.Height` is checked, if it's `<= 0` it falls back to: `View.RequestWidth`/`View.RequestHeight`, if it's `<= 0` it falls back to using `DownsampleWidth`/`DownsampleHeight` properties.
 ## Transformations properties
 ### Transformations (`List<ITransformation>`, default: `null`)
-TODO
+
+Images can be transformed when loading (original files won't be modified). To use predefined transformations, just add `FFImageLoading.Transformations` package to your projects. 
+
+- For a description of transformations see here: [Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Transformations-Guide)
+- You can also create own transformations, guide here: [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
+
+#### Example:
+##### This transformation will transform source image to grayscale, circle-cropeed image
+```C#
+var cachedImage = new CachedImage() {
+	HorizontalOptions = LayoutOptions.FillAndExpand,
+	VerticalOptions = LayoutOptions.FillAndExpand,
+	DownsampleToViewSize = true,
+	LoadingPlaceholder = "loading.png",
+	ErrorPlaceholder = "error.png",
+	Transformations = new System.Collections.Generic.List<ITransformation>() {
+		new GrayscaleTransformation(),
+		new CircleTransformation(),
+	},
+	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg",
+};
+```
+
 ## Other properties
 ### TransparencyEnabled (`bool?`, default: `null`)
-TODO
+On Android transparency is disabled by default. This feature is not yet implemented on iOS or Windows Phone. Transparency causes images to consume twice more memory. With this property you can enable transparency for a view. Please note: Some transformations force transparency (like `CircleTransformation`) even when this option is disabled.
 ### FadeAnimationEnabled (`bool?`, default: `null`)
-TODO
-
+Sets if fade animation on image loading should be enabled or disabled.
 
 # Methods
 ## Instance methods
 ### `Cancel()`
-TODO
+Cancels image loading.
 ### `GetImageAsJPG(int quality, int desiredWidth = 0, int desiredHeight = 0)`
-TODO
+Gets the currently visible image as JPG byte array.
 ### `GetImageAsPNG(int quality, int desiredWidth = 0, int desiredHeight = 0)`
-TODO
+Gets the currently visible image as PNG byte array.
 
 ## Static methods
 ### `CachedImage.ClearCache(Cache.CacheType cacheType)`
-TODO
+Clears the cache (`Memory`, `Disk`, `All`)
 ### `CachedImage.InvalidateCache(string key, Cache.CacheType cacheType)`
-TODO
+Clears the cache for a specified entry (`Memory`, `Disk`, `All`). Could be an url or filename / file path.
 
 # Events
 ### Success
-TODO
+Occurs after every image loading success. Returns: original ImageSize, `LoadingResult`
 ### Error
-TODO
+Occurs after every image loading error. Returns: `Exception`
 ### Finish
-TODO
+Occurs after every image loading. Returns: `IScheduledWork`
