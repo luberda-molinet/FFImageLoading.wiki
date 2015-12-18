@@ -1,3 +1,9 @@
+# ImageViewAsync
+Unlike Picasso you cannot use FFImageLoading with standard ImageViews. Instead simply load your images into ImageViewAsync instances. Updating your code is very easy since ImageViewAsync inherits from ImageView.
+
+# Transparency
+By default, on Android, images are loaded without transparency channel. This allows saving 50% of memory since 1 pixel uses 2 bytes instead of 4 bytes in RGBA. This is overridable for all images using `ImageService.Initialize(loadWithTransparencyChannel:true)` or, per image request, by explicitly setting `TaskParameter.TransparencyChannel(true or false)`.
+
 # Source
 On Android images can be loaded from Internet, Resources, Assets or File.
 
