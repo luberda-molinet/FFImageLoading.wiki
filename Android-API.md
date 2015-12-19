@@ -30,3 +30,10 @@ When you want to load the image from a file:
 ```C#
 ImageService.LoadFile(fullPathToImage).Into(_imageView);
 ```
+
+## Stream
+The image can be loaded from an existing Stream. In this case the image is not cached in memory.
+Please note that the Stream is automatically closed.
+```C#
+ImageService.LoadStream(originalStream).Into(_imageView);
+```
