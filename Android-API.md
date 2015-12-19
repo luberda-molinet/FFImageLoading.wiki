@@ -8,7 +8,7 @@ By default, on Android, images are loaded without transparency channel. This all
 On Android images can be loaded from Internet, Resources, Assets or File.
 
 ## Internet
-Or from an URL. In this case the image is cached (by default 30 days but there is an optional TimeSpan so you can choose yours).
+When the image is loaded from internet the image is cached on disk (by default 30 days but there is an optional TimeSpan so you can choose yours).
 ```C#
 ImageService.LoadUrl(urlToImage).Into(_imageView);
 ```
