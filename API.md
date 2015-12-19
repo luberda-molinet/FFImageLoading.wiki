@@ -56,16 +56,6 @@ ImageService.LoadUrl(urlToImage)
 .Into(_imageView);
 ```
 
-# Retry
-If your download failed, or something wrong happened, it can be automatically retried.
-
-In this example, if loading from the URL failed then it will try 3 more times with a 200ms interval between each trial:
-```C#
-ImageService.LoadUrl(urlToImage)
-.Retry(3, 200)
-.Into(_imageView);
-```
-
 # Limit memory usage
 
 ## Reduce image dimensions
@@ -94,4 +84,27 @@ Example:
 ImageService.LoadUrl(urlToImage)
 .Transform(new GrayscaleTransformation())
 .Into(imgDisplay);
+```
+
+# Other
+## Retry
+If your download failed, or something wrong happened, it can be automatically retried.
+
+In this example, if loading from the URL failed then it will try 3 more times with a 200ms interval between each trial:
+```C#
+ImageService.LoadUrl(urlToImage)
+.Retry(3, 200)
+.Into(_imageView);
+```
+
+## Fading animation while loading image
+
+By default a fading animation starts when an image is loaded.
+If there was a placeholder it fades from it to the destination image.
+If there was no placeholder it fades from white to the image.
+It can be disabled per image:
+```C#
+ImageService.LoadUrl("urlToImage")
+.FadeAnimation(false)
+.Into(_imageView);
 ```
