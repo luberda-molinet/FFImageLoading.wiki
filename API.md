@@ -100,8 +100,8 @@ ImageService.LoadUrl(urlToImage)
 ## Fading animation while loading image
 
 By default a fading animation starts when an image is loaded.
-If there was a placeholder it fades from it to the destination image.
-If there was no placeholder it fades from white to the image.
+- If there was a placeholder it fades from it to the destination image.
+- If there was no placeholder it fades from white to the image.
 It can be disabled per image:
 ```C#
 ImageService.LoadUrl("urlToImage")
