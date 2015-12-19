@@ -14,6 +14,13 @@ ImageService.LoadFile(fullPathToImage).Into(_imageView);
 ```
 Remark: on iOS both `ImageService.LoadFileFromApplicationBundle` and `ImageService.CompiledResource` have the same effect as `ImageService.LoadFile`.
 
+## Stream
+The image can be loaded from an existing Stream. In this case the image is not cached in memory.
+Please note that the Stream is automatically closed.
+```C#
+ImageService.LoadStream(originalStream).Into(_imageView);
+```
+
 # WebP image format
 
 WebP is supported on iOS using [WebP.Touch](https://github.com/molinch/WebP.Touch) (included as a Nuget dependency). WebP.Touch is a wrapper around official WebP lib from Google.
