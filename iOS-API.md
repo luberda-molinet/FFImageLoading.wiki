@@ -6,6 +6,8 @@ When the image is loaded from internet the image is cached on disk (by default 3
 ```C#
 ImageService.LoadUrl(urlToImage).Into(_imageView);
 ```
+On iOS9 you might need to configure ATS (App Transport Security): http://ste.vn/2015/06/10/configuring-app-transport-security-ios-9-osx-10-11/
+By default ATS prevents requests to non HTTPS website. This is easily configurable.
 
 ## File
 when you want to load the image from a file or application bundle:
