@@ -1,5 +1,13 @@
 # ImageService.Initialize() method
-TODO
+
+You can override global defaults by calling ImageService.Initialize method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more.
+
+```C#
+public static void Initialize(int? maxCacheSize = null, HttpClient httpClient = null, 
+	IWorkScheduler scheduler = null, IMiniLogger logger = null, IDiskCache diskCache = null, 
+	IDownloadCache downloadCache = null, bool? loadWithTransparencyChannel = null, bool? fadeAnimationEnabled = null,
+	int httpHeadersTimeout = HttpHeadersTimeout, int httpReadTimeout = HttpReadTimeout)
+```
 
 # Async/Await support and custom exception handling
 If you don't want to use the [Retry() functionality](https://github.com/molinch/FFImageLoading/wiki/API#retry) but have your custom error handling/retry logic (for example: because you use [Polly](https://github.com/App-vNext/Polly)). Then you can use IntoAsync() instead of Into()
