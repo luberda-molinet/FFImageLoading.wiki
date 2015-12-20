@@ -1,6 +1,6 @@
 # ImageService.Initialize() method
 
-You can override global defaults by calling ImageService.Initialize method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more.
+You can override global defaults by calling `ImageService.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more.
 
 ```C#
 public static void Initialize(int? maxCacheSize = null, HttpClient httpClient = null, 
