@@ -1,3 +1,6 @@
+# ImageService.Initialize()
+TODO
+
 # Async/Await support and custom exception handling
 If you don't want to use the [Retry() functionality](https://github.com/molinch/FFImageLoading/wiki/API#retry) but have your custom error handling/retry logic (for example: because you use [Polly](https://github.com/App-vNext/Polly)). Then you can use IntoAsync() instead of Into()
 ```C#
