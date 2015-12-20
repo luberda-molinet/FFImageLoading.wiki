@@ -1,4 +1,4 @@
-# ImageService.Initialize()
+# ImageService.Initialize() method
 TODO
 
 # Async/Await support and custom exception handling
