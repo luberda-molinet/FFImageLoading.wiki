@@ -1,4 +1,4 @@
-FFImageLoading for Forms has a `CachedImage` - a direct `Image` class replacement. It's used just the same but it has some additional properties.
+FFImageLoading for Forms provides `CachedImage` - a direct `Image` class replacement. It's used just the same but it has some additional properties.
 
 ## Important
 You must add this line to your platform specific project (`AppDelegate.cs`, `MainActivity.cs`, etc) before you use FFImageLoading:
