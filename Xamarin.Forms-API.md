@@ -94,6 +94,29 @@ var cachedImage = new CachedImage() {
 	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg",
 };
 ```
+##### This transformation will transform source image to grayscale
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+	x:Class="FFImageLoading.Forms.Sample.Pages.XamlSimpleExamplePage"
+	xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+	xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+    Title="Basic XAML Example">
+	<ContentPage.Content>
+		<ffimageloading:CachedImage HorizontalOptions="Center" VerticalOptions="Center"
+			WidthRequest="300" HeightRequest="300"
+			DownsampleToViewSize="true"
+			Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg">
+			<ffimageloading:CachedImage.Transformations>
+				<fftransformations:GrayscaleTransformation />
+			</ffimageloading:CachedImage.Transformations>
+		</ffimageloading:CachedImage>
+	</ContentPage.Content>
+</ContentPage>
+```
+
+### TransformPlaceholders (`bool?`, default: `null`)'
+Indicates if transforms should be applied to placeholders. By default this value comes from ImageService.Config.TransformPlaceholders.
 
 ## Other properties
 ### TransparencyEnabled (`bool?`, default: `null`)
