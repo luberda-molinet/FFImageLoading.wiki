@@ -12,6 +12,8 @@ public BlurredTransformation(double radius)
 
 ```C#
 public CircleTransformation()
+
+public CircleTransformation(double borderSize, string borderHexColor)
 ```
 
 [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_CircleTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_CircleTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_CircleTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_CircleTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_CircleTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_CircleTransformation.png)
@@ -122,9 +124,11 @@ public RotateTransformation(double degrees, bool ccw, bool resize)
 ## RoundedTransformation
 
 ```C#
-public RoundedTransformation(double radius)
+public RoundedTransformation(double radius
 
 public RoundedTransformation(double radius, double cropWidthRatio, double cropHeightRatio)
+
+public RoundedTransformation(double radius, double cropWidthRatio, double cropHeightRatio, double borderSize, string borderHexColor)
 ```
 
 [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_RoundedTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_RoundedTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_RoundedTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_RoundedTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_RoundedTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_RoundedTransformation.png)
