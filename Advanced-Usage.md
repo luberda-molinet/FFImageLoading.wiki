@@ -3,10 +3,10 @@
 You can override global defaults by calling `ImageService.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more.
 
 ```C#
-public static void Initialize(int? maxCacheSize = null, HttpClient httpClient = null, 
-	IWorkScheduler scheduler = null, IMiniLogger logger = null, IDiskCache diskCache = null, 
-	IDownloadCache downloadCache = null, bool? loadWithTransparencyChannel = null, bool? fadeAnimationEnabled = null,
-	int httpHeadersTimeout = HttpHeadersTimeout, int httpReadTimeout = HttpReadTimeout)
+public static void Initialize(int? maxCacheSize = null, HttpClient httpClient = null, IWorkScheduler scheduler = null, 
+IMiniLogger logger = null, IDiskCache diskCache = null, IDownloadCache downloadCache = null, 
+bool? loadWithTransparencyChannel = null, bool? fadeAnimationEnabled = null, bool? transformPlaceholders = null,
+InterpolationMode? downsampleInterpolationMode = null, int httpHeadersTimeout = HttpHeadersTimeout, int httpReadTimeout = HttpReadTimeout)
 ```
 
 # Async/Await support and custom exception handling
