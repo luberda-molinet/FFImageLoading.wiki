@@ -62,6 +62,9 @@ If image download failed, or something wrong happened, it can be automatically r
 ### CacheDuration (`Timespan `, default: `TimeSpan.FromDays(90)`)
 Defines how long file cache of downloaded image is valid.
 ## Downsampling properties
+
+**DownSample always maintain original image aspect ratio. If you set both `DownsampleWidth` and `DownsampleWidth`, one of them is ignored.**
+
 ### DownsampleWidth (`int`, default: `0`)
 Resizes image to defined width in pixels (or DIP if `DownsampleUseDipUnits` property is set to `true`. If you set this property don't set `DownsampleHeight` as aspect ratio will be maintained.
 ### DownsampleHeight (`int`, default: `0`)
