@@ -6,7 +6,7 @@ You can override `CachedImage` global defaults by calling `ImageService.Initiali
 
 You can force FFImageLoading to use custom keys for cache. For that you need to make your own ICacheKeyFactory implementation and set `CachedImage.CacheKeyFactory` property to it.
 
-## Example:
+### Custom cache key Example:
 
 ```C#
 class CustomCacheKeyFactory : ICacheKeyFactory
@@ -42,6 +42,8 @@ class CustomCacheKeyFactory : ICacheKeyFactory
 }
 ```
 
+### Custom cache key factory C# usage
+
 ```C#
 var cachedImage = new CachedImage() {
 	HorizontalOptions = LayoutOptions.Center,
@@ -57,6 +59,8 @@ var cachedImage = new CachedImage() {
 	CacheKeyFactory = new CustomCacheKeyFactory(),
 };
 ```
+
+### Custom cache key factory XAML usage
 
 ```XML
 <ffimageloading:CachedImage HorizontalOptions="Center" VerticalOptions="Center"
