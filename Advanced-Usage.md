@@ -9,6 +9,33 @@ bool? loadWithTransparencyChannel = null, bool? fadeAnimationEnabled = null, boo
 InterpolationMode? downsampleInterpolationMode = null, int httpHeadersTimeout = HttpHeadersTimeout, int httpReadTimeout = HttpReadTimeout)
 ```
 
+# Custom logger
+By default FFImageLoading errors are logged to console. If you want to change that you can create a custom logger. Example:
+
+```C#
+public class CustomMiniLogger: IMiniLogger
+{
+	public void Debug(string message)
+	{
+	}
+
+	public void Error(string errorMessage)
+	{
+		Insights.Report(ex);
+	}
+
+	public void Error(string errorMessage, Exception ex)
+	{
+		Insights.Report(ex, new Dictionary <string, string> { {"message", errorMessage} });
+	}
+}
+```
+
+and instruct FFImageloading to use it in a platform specific project with:
+```C#
+ImageService.Initialize(logger: new CustomMiniLogger());
+```
+
 # Async/Await support and custom exception handling
 If you don't want to use the [Retry() functionality](https://github.com/molinch/FFImageLoading/wiki/API#retry) but have your custom error handling/retry logic (for example: because you use [Polly](https://github.com/App-vNext/Polly)). Then you can use IntoAsync() instead of Into()
 ```C#
