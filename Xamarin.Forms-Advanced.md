@@ -6,6 +6,9 @@ If you use `CachedImage` views inside ViewCells used by ListViews with `ListView
 
 You can override `CachedImage` global defaults by calling `ImageService.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more. **Read more details here: [link](https://github.com/molinch/FFImageLoading/wiki/Advanced-Usage#imageserviceinitialize-method)**
 
+# Custom logger
+**Read more details here: [link](https://github.com/molinch/FFImageLoading/wiki/Advanced-Usage#custom-logger)**
+
 # Custom cache keys
 
 You can force FFImageLoading to use custom keys for cache. For that you need to make your own ICacheKeyFactory implementation and set `CachedImage.CacheKeyFactory` property to it.
