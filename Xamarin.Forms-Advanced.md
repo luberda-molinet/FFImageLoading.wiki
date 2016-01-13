@@ -13,6 +13,27 @@ You can override `CachedImage` global defaults by calling `ImageService.Initiali
 
 You can force FFImageLoading to use custom keys for cache. For that you need to make your own ICacheKeyFactory implementation and set `CachedImage.CacheKeyFactory` property to it.
 
+# Custom Transformations
+
+Preferred way to implement custom transformations for PCL Xamarin.Forms projects is to use PCL Bait&switch technique (http://log.paulbetts.org/the-bait-and-switch-pcl-trick/).
+
+- Transformations should be implemented in a separate projects
+	- Separate transformations project for Android *- reference it in Android platform specific project*
+	- Separate transformations project for iOS *- reference it in iOS platform specific project*
+
+	- Separate transformations project for Windows *- reference it in Windows platform specific project*
+
+	- Separate transformations project for Shared Project *- reference it in a Xamarin.Forms specific project (where the Page definitions are). If you don't use PCL project (but shared) you don't need it*
+- All projects must have the same:
+  - Assembly names - *(Xamarin Studio: Project Options -> Main Settings -> Default Namespace)*
+  - Namespaces - *(Xamarin Studio: Project Options -> Output -> Assembly Name)*
+  - Versions - *Add eg. `[assembly: AssemblyVersion("1.0.0")]` to each project `AssemblyInfo.cs` file*
+- All implemented transformations must have the same: 
+  - Constructors
+  - Namespaces
+
+For platform a specific guide see this: [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
+
 ### Custom cache key Example:
 
 ```C#
