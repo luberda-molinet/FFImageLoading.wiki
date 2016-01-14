@@ -9,10 +9,6 @@ You can override `CachedImage` global defaults by calling `ImageService.Initiali
 # Custom logger
 **Read more details here: [link](https://github.com/molinch/FFImageLoading/wiki/Advanced-Usage#custom-logger)**
 
-# Custom cache keys
-
-You can force FFImageLoading to use custom keys for cache. For that you need to make your own ICacheKeyFactory implementation and set `CachedImage.CacheKeyFactory` property to it.
-
 # Custom Transformations
 
 Preferred way to implement custom transformations for PCL Xamarin.Forms projects is to use PCL Bait&switch technique (http://log.paulbetts.org/the-bait-and-switch-pcl-trick/).
@@ -33,6 +29,10 @@ Preferred way to implement custom transformations for PCL Xamarin.Forms projects
   - Namespaces
 
 For platform a specific guide see this: [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
+
+# Custom cache keys
+
+You can force FFImageLoading to use custom keys for cache. For that you need to make your own ICacheKeyFactory implementation and set `CachedImage.CacheKeyFactory` property to it.
 
 ### Custom cache key Example:
 
