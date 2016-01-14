@@ -79,7 +79,7 @@ If set to `true` image will resize to an image view size. Please note: this coul
 Images can be transformed when loading (original files won't be modified). To use predefined transformations, just add `FFImageLoading.Transformations` package to your projects. 
 
 - For a description of transformations see here: [Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Transformations-Guide)
-- You can also create own transformations, guide here: [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
+- You can also create own transformations, guide here: [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide) and here: [Xamarin.Forms Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-Advanced#custom-transformations)
 
 #### Example:
 ##### This transformation will transform source image to grayscale, circle-cropped image
@@ -126,14 +126,16 @@ Indicates if transforms should be applied to placeholders. By default this value
 On Android transparency is disabled by default. This feature is not yet implemented on iOS or Windows Phone. Transparency causes images to consume twice more memory. With this property you can enable transparency for a view. Please note: Some transformations force transparency (like `CircleTransformation`) even when this option is disabled.
 ### FadeAnimationEnabled (`bool?`, default: `null`)
 Sets if fade animation on image loading should be enabled or disabled.
+### CacheKeyFactory
+Gets or sets the cache custom key factory. More here: [Custom cache keys](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-Advanced#custom-cache-keys)
 
 # Methods
 ## Instance methods
 ### Cancel()
 Cancels image loading.
-### GetImageAsJPG(int quality, int desiredWidth = 0, int desiredHeight = 0)
+### GetImageAsJpgAsync(int quality = 90, int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as JPG byte array.
-### GetImageAsPNG(int quality, int desiredWidth = 0, int desiredHeight = 0)
+### GetImageAsPngAsync(int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as PNG byte array.
 
 ## Static methods
@@ -141,7 +143,8 @@ Gets the currently visible image as PNG byte array.
 Clears the cache (`Memory`, `Disk`, `All`)
 ### CachedImage.InvalidateCache(string key, Cache.CacheType cacheType)
 Clears the cache for a specified entry (`Memory`, `Disk`, `All`). Could be an url or filename / file path.
-
+### CachedImage.SetPauseWork(bool pauseWork)
+Pauses image loading (enable or disable).
 # Events
 ### Success
 Occurs after every image loading success. Returns: original ImageSize, `LoadingResult`
