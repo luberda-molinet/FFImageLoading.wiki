@@ -72,7 +72,7 @@ Resizes image to defined height in pixels (or DIP if `DownsampleUseDipUnits` pro
 ### DownsampleUseDipUnits (`bool`, default: `false`)
 If set to `true`, `DownsampleWidth` and `DownsampleHeight` properties will use DIP units (device independent points).
 ### DownsampleToViewSize (`bool`, default: `false`)
-If set to `true` image will resize to an image view size. Please note: this could not work on some layouts (eg. absolute layouts without `RequestWidth`/`RequestWidthHeight` specified, LayoutOptions.Start, etc). Algorithm for choosing size: First `View.Width`/`View.Height` is checked, if it's `<= 0` it falls back to: `View.RequestWidth`/`View.RequestHeight`, if it's `<= 0` it falls back to using `DownsampleWidth`/`DownsampleHeight` properties.
+If set to `true` image will resize to an image view size. Please note: this could not work on some layouts (eg. absolute layouts without `RequestWidth`/`RequestWidthHeight` specified, LayoutOptions.Start, etc). Algorithm for choosing size: First `View.Width`/`View.Height` is checked, if it's `<= 0` it falls back to: `View.RequestWidth`/`View.RequestHeight`, if it's `<= 0` it falls back to using `DownsampleWidth`/`DownsampleHeight` properties. **It's not the best option for image views that have no initial size defined. For that you should use `DownsampleWidth` or `DownsampleHeight` properties and set your downsample size manually.**
 ## Transformations properties
 ### Transformations (`List<ITransformation>`, default: `null`)
 
