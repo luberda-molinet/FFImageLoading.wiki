@@ -1,6 +1,33 @@
 # Usage in ListView with ListViewCachingStrategy.RecycleElement enabled
 
-If you use `CachedImage` views inside ViewCells used by ListViews with `ListViewCachingStrategy.RecycleElement` enabled, instead using bindings for setting `Source` property - please use ViewCell's `OnBindingContextChanged` override to update it avoiding loading images to wrong views.
+rely on Bindings to the Source property of an Image, and instead manually update those properties to your data in the OnBindingContextChanged of a ViewCell implementation.
+
+If you use `CachedImage` views inside ViewCells used by ListViews with `ListViewCachingStrategy.RecycleElement` enabled, don't rely on bindings for setting the `Source` property - please use ViewCell's `OnBindingContextChanged` override of a ViewCell implementation to update it, avoiding loading images to wrong views. Example:
+
+```C#
+public class MyCustomCell : ViewCell
+{
+	readonly CachedImage cachedImage = null;
+
+	public MyCustomCell()
+	{
+		cachedImage = new CachedImage();
+		View = cachedImage;
+	}
+
+	protected override void OnBindingContextChanged()
+	{
+		var item = BindingContext as Item;
+
+		if (item == null)
+			return;
+
+		cachedImage.Source = item.ImageUrl;
+
+		base.OnBindingContextChanged();
+	}
+}
+```
 
 # ImageService.Initialize() method
 
