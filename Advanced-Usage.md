@@ -6,7 +6,7 @@ You can override global defaults by calling `ImageService.Initialize` method in 
 public static void Initialize(Configuration config)
 ```
 
-Default configuration values are here: [Configuration.cs](https://github.com/molinch/FFImageLoading/blob/master/source/FFImageLoading.Common/Config/Configuration.cs)
+Available configuration properties and their default values are here: [Configuration.cs](https://github.com/molinch/FFImageLoading/blob/master/source/FFImageLoading.Common/Config/Configuration.cs)
 
 # Custom logger
 By default FFImageLoading errors are logged to console. If you want to change that you can create a custom logger. Example:
