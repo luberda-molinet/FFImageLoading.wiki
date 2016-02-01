@@ -3,11 +3,10 @@
 You can override global defaults by calling `ImageService.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more. *To use this method, you need to add a `System.Net.Http` nuget package (PCL projects) or add a reference to `System.Net.Http` (Android, iOS - Xamarin Studio: Edit references menu)
 
 ```C#
-public static void Initialize(int? maxCacheSize = null, HttpClient httpClient = null, IWorkScheduler scheduler = null, 
-IMiniLogger logger = null, IDiskCache diskCache = null, IDownloadCache downloadCache = null, 
-bool? loadWithTransparencyChannel = null, bool? fadeAnimationEnabled = null, bool? transformPlaceholders = null,
-InterpolationMode? downsampleInterpolationMode = null, int httpHeadersTimeout = HttpHeadersTimeout, int httpReadTimeout = HttpReadTimeout)
+public static void Initialize(Configuration config)
 ```
+
+Default configuration values are here: [Configuration.cs](https://github.com/molinch/FFImageLoading/blob/master/source/FFImageLoading.Common/Config/Configuration.cs)
 
 # Custom logger
 By default FFImageLoading errors are logged to console. If you want to change that you can create a custom logger. Example:
