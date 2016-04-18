@@ -17,10 +17,9 @@ ImageService.LoadFile(fullPathToImage).Into(_imageView);
 Remark: on iOS both `ImageService.LoadFileFromApplicationBundle` and `ImageService.CompiledResource` have the same effect as `ImageService.LoadFile`.
 
 ## Stream
-The image can be loaded from an existing Stream. In this case the image is not cached in memory.
-Please note that the Stream is automatically closed.
+The image can be loaded from an existing Stream. Pleas note: In this case the image is only cached in memory when custom key is provided. Please note that the Stream is automatically closed.
 ```C#
-ImageService.LoadStream(originalStream).Into(_imageView);
+ImageService.LoadStream((token) => { return SomeMethodWhichReturnsStream(token); }).Into(_imageView);
 ```
 
 # WebP image format
