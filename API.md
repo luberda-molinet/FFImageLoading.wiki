@@ -7,7 +7,7 @@ In order to be notified when the image is successfully loaded or when there were
 
 ## Success
 ```C#
-ImageService.LoadUrl(urlToImage)
+ImageService.Instance.LoadUrl(urlToImage)
 .Success(() =>
 {
   // your code here...
@@ -29,7 +29,7 @@ The image source, of type [LoadingResult](https://github.com/molinch/FFImageLoad
 ## Process finished
 Finish callback is invoked when image loading process finished, whatever the result, success, failure or cancellation:
 ```C#
-ImageService.LoadUrl(urlToImage)
+ImageService.Instance.LoadUrl(urlToImage)
 .Finish(workScheduled =>
 {
   // your code here...
@@ -43,7 +43,7 @@ It is possible to define placeholders while image is loading or when an error oc
 
 ## Loading
 ```C#
-ImageService.LoadUrl(urlToImage)
+ImageService.Instance.LoadUrl(urlToImage)
 .LoadingPlaceholder("loading.png") // placeholder loaded from file
 .Into(_imageView);
 ```
@@ -51,7 +51,7 @@ By default placeholders are loaded from file but you can also specify the ImageS
 
 ## Error
 ```C#
-ImageService.LoadUrl(urlToImage)
+ImageService.Instance.LoadUrl(urlToImage)
 .ErrorPlaceholder("http://mydomain.com/error.png", ImageSource.Url) // placeholder loaded from a URL
 .Into(_imageView);
 ```
@@ -63,14 +63,14 @@ Take advantage of `DownSample` to reduce memory usage from images. You can redef
 Even though method allows two optional parameters you should only provide either width or height. Aspect ratio will be kept based on provided value.
 ```C#
 // In this example height will be calculated to match width while keeping the same aspect ratio.
-ImageService.LoadUrl(urlToImage).DownSample(width: 150).Into(_imageView);
+ImageService.Instance.LoadUrl(urlToImage).DownSample(width: 150).Into(_imageView);
 ```
 
 ## Remove transparency
 The alpha channel contains the transparency information. Transparency causes images to consume twice more memory. If you don't need transparency, and hence want to save memory, use:
 ```C#
 // In this example height will be calculated to match width while keeping the same aspect ratio.
-ImageService.LoadUrl(urlToImage).TransparencyChannel(false).Into(_imageView);
+ImageService.Instance.LoadUrl(urlToImage).TransparencyChannel(false).Into(_imageView);
 ```
 On Android transparency is disabled by default. This feature is not yet implemented on iOS or Windows Phone.
 
@@ -81,7 +81,7 @@ Transformations allow a whole new range of possibilities. Crop an image on the f
 Example:
 ```C#
 // Image will have gray colors only.
-ImageService.LoadUrl(urlToImage)
+ImageService.Instance.LoadUrl(urlToImage)
 .Transform(new GrayscaleTransformation())
 .Into(imgDisplay);
 ```
@@ -92,7 +92,7 @@ If your download failed, or something wrong happened, it can be automatically re
 
 In this example, if loading from the URL failed then it will try 3 more times with a 200ms interval between each trial:
 ```C#
-ImageService.LoadUrl(urlToImage)
+ImageService.Instance.LoadUrl(urlToImage)
 .Retry(3, 200)
 .Into(_imageView);
 ```
@@ -104,7 +104,7 @@ By default a fading animation starts when an image is loaded.
 - If there was no placeholder it fades from white to the image.
 It can be disabled per image:
 ```C#
-ImageService.LoadUrl("urlToImage")
+ImageService.Instance.LoadUrl("urlToImage")
 .FadeAnimation(false)
 .Into(_imageView);
 ```
