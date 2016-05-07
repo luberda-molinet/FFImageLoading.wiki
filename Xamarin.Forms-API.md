@@ -119,7 +119,7 @@ var cachedImage = new CachedImage() {
 ```
 
 ### TransformPlaceholders (`bool?`, default: `null`)'
-Indicates if transforms should be applied to placeholders. By default this value comes from ImageService.Config.TransformPlaceholders.
+Indicates if transforms should be applied to placeholders. By default this value comes from `ImageService.Instance.Config.TransformPlaceholders`
 
 ## Other properties
 ### TransparencyEnabled (`bool?`, default: `null`)
