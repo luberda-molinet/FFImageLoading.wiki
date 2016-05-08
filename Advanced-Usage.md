@@ -1,6 +1,7 @@
 # ImageService.Instance.Initialize() method
 
-You can override global defaults by calling `ImageService.Instance.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more. *To use this method, you need to add a `System.Net.Http` nuget package (PCL projects) or add a reference to `System.Net.Http` (Android, iOS - Xamarin Studio: Edit references menu)
+You can override global defaults by calling `ImageService.Instance.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more.
+To use this method, you need to add a `System.Net.Http` nuget package (PCL projects) or add a reference to `System.Net.Http` (Android, iOS - Xamarin Studio: Edit references menu)
 
 ```C#
 public static void Initialize(Configuration config)
