@@ -139,12 +139,12 @@ Gets the currently visible image as JPG byte array.
 Gets the currently visible image as PNG byte array.
 
 ## Static methods
-### CachedImage.ClearCache(Cache.CacheType cacheType)
-Clears the cache (`Memory`, `Disk`, `All`)
-### CachedImage.InvalidateCache(string key, Cache.CacheType cacheType)
+### CachedImage.InvalidateCache(string key, Cache.CacheType cacheType, bool removeSimilar = false)
 Clears the cache for a specified entry (`Memory`, `Disk`, `All`). Could be an url or filename / file path.
-### CachedImage.SetPauseWork(bool pauseWork)
-Pauses image loading (enable or disable).
+If removeSimilar is set to `true` then it also removes all image cache variants 
+### CachedImage.InvalidateCache(ImageSource source, Cache.CacheType cacheType, bool removeSimilar = false)
+Same but with an ImageSource.
+
 # Events
 ### Success
 Occurs after every image loading success. Returns: original ImageSize, `LoadingResult`
