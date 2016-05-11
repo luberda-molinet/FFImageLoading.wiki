@@ -55,6 +55,13 @@ ImageService.Instance.LoadUrl(urlToImage)
 .ErrorPlaceholder("http://mydomain.com/error.png", ImageSource.Url) // placeholder loaded from a URL
 .Into(_imageView);
 ```
+# Preload
+It is possible to preload requests so they are cached ahead of time.
+In that case the request should finish with `.Preload()` and should not have any target (ie: `.Into(target)`).
+```C#
+// In this example urlToImage will be added to cache without being assigned to any target.
+ImageService.Instance.LoadUrl(urlToImage).Preload();
+```
 
 # Limit memory usage
 
