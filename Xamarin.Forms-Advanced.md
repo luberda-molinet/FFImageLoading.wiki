@@ -27,6 +27,8 @@ public class MyCustomCell : ViewCell
 }
 ```
 
+More info here: https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/performance/#RecycleElement
+
 # ImageService.Instance.Initialize() method
 
 You can override `CachedImage` global defaults by calling `ImageService.Instance.Initialize` method in platform specific project. You can globally enable transparency channel, disable fade animation, specify own logger, timeouts and a lot more. **Read more details here: [link](https://github.com/molinch/FFImageLoading/wiki/Advanced-Usage#imageserviceinitialize-method)**
