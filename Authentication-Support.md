@@ -6,6 +6,7 @@ ImageService.Instance.Initialize(new Configuration
 });
 ```
 
+Now if you need a custom token be added to each requests:
 ```c#
 namespace MyNamespace
 {
