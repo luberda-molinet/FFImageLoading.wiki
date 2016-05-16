@@ -3,7 +3,8 @@ If your web server, or API, requires an authentication you can give it using a c
 ImageService.Instance.Initialize(new Configuration
 {
 	HttpClient = new HttpClient(new AuthenticatedHttpImageClientHandler(_authService.GetToken))
-});```
+});
+```
 
 ```c#
 namespace MyNamespace
@@ -24,4 +25,5 @@ namespace MyNamespace
             return await base.SendAsync(request, cancellationToken).ConfigureAwait(false);
         }
     }
-}```
+}
+```
