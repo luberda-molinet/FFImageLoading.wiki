@@ -70,6 +70,9 @@ A single item can be removed from cache by awaiting:
 ```c#
 await ImageService.Instance.InvalidateCacheEntryAsync(string key, CacheType cacheType, bool removeSimilar=false);
 ```
+Removes image with given key from specified caches (`Memory`, `Disk`, `All`).
+If `removeSimilar` is false then it will only remove this exact key. If a similar transformed image exists it will not be removed.
+Otherwise, when `removeSimilar` is true, even the transformed image will be removed from cache. 
 
 ## All images
 All caches can be cleared by awaiting:
@@ -78,7 +81,7 @@ await ImageService.Instance.InvalidateCacheAsync(CacheType cacheType);
 ```
 Or, for memory cache only:
 ```c#
-ImageService.Instance. InvalidateMemoryCache();
+ImageService.Instance.InvalidateMemoryCache();
 ```
 Or, for disk cache only:
 ```c#
