@@ -138,12 +138,26 @@ Gets the currently visible image as JPG byte array.
 ### GetImageAsPngAsync(int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as PNG byte array.
 
-## Static methods
-### CachedImage.InvalidateCache(string key, Cache.CacheType cacheType, bool removeSimilar = false)
+## Clear cache
+
+### Single item
+For a single item some static methods exists directly on CachedImage.
+
+#### Using name (string)
+
+```c#
+CachedImage.InvalidateCache(string key, Cache.CacheType cacheType, bool removeSimilar = false)
+```
 Clears the cache for a specified entry (`Memory`, `Disk`, `All`). Could be an url or filename / file path.
 If removeSimilar is set to `true` then it also removes all image cache variants 
-### CachedImage.InvalidateCache(ImageSource source, Cache.CacheType cacheType, bool removeSimilar = false)
+#### Using an ImageSource
+```c#
+CachedImage.InvalidateCache(ImageSource source, Cache.CacheType cacheType, bool removeSimilar = false)
+```
 Same but with an ImageSource.
+
+### Multiple items
+For multiple items please read `ImageService` section: https://github.com/luberda-molinet/FFImageLoading/wiki/Advanced-Usage#clear-cache
 
 # Events
 ### Success
