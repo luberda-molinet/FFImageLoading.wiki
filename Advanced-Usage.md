@@ -64,6 +64,27 @@ protected override void OnResume()
 }
 ```
 
+# Clear cache
+## Single item
+A single item can be removed from cache by awaiting:
+```c#
+await ImageService.Instance.InvalidateCacheEntryAsync(string key, CacheType cacheType, bool removeSimilar=false);
+```
+
+## All images
+All caches can be cleared by awaiting:
+```c#
+await ImageService.Instance.InvalidateCacheAsync(CacheType cacheType);
+```
+Or, for memory cache only:
+```c#
+ImageService.Instance. InvalidateMemoryCache();
+```
+Or, for disk cache only:
+```c#
+await ImageService.Instance. InvalidateDiskCacheAsync();
+```
+
 # Scroll high performances
 If you want to load many images in a scrollable list view or horizontal list view and you have performance issues while you fling. In our app with more than 1000 items in an horizontal list view it was the case. To solve it we used:
 ```C#
