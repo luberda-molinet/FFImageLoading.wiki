@@ -19,4 +19,4 @@ Welcome to the FFImageLoading wiki!
   - [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
 
 - **Other**
-  - [MvvmCross usage]
+  - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
