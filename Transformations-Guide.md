@@ -34,6 +34,13 @@ Included sample matrices:
 
 [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_ColorSpaceTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_ColorSpaceTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_ColorSpaceTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_ColorSpaceTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_ColorSpaceTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_ColorSpaceTransformation.png)
 
+#### ColorToMatrix
+There is also an extension method to allow any color to be converted into a `float[][]`. The use of this is very simple for example: `Xamarin.Forms.Color.Red.ColorToMatrix()`
+
+This will return the multidimensional float array necessary for the `ColorSpaceTransformation` constructor. There is an optional parameter as well to specify the brightness, for example: `Xamarin.Forms.Color.Blue.ColorToMatrix(0.2f)`
+
+You can supply a positive float value to brighten up the image, or a negative float value to darken the image. You just need to include `FFImageLoading.Forms` in your project.
+
 ## CornersTransformation
 
 ```C#
