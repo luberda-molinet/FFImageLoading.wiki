@@ -23,7 +23,7 @@ var cachedImage = new CachedImage() {
 	TransparencyEnabled = false,
 	LoadingPlaceholder = "loading.png",
 	ErrorPlaceholder = "error.png",
-	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg",
+	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg"
 };
 ```
 ## XAML
@@ -94,7 +94,7 @@ var cachedImage = new CachedImage() {
 		new GrayscaleTransformation(),
 		new CircleTransformation(),
 	},
-	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg",
+	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg"
 };
 ```
 ##### This transformation will transform source image to grayscale
