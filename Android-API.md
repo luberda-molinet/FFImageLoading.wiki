@@ -13,7 +13,7 @@ When the image is loaded from internet the image is cached on disk (by default 3
 ImageService.Instance.LoadUrl(urlToImage).Into(_imageView);
 ```
 
-## Ressources
+## Resources
 If you don't know what are resources you can read [Xamarin resources documentation](https://developer.xamarin.com/guides/android/application_fundamentals/resources_in_android/part_1_-_android_resource_basics/).
 ```C#
 ImageService.Instance.LoadCompiledResource(fullPathToImage).Into(_imageView);
