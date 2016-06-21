@@ -118,6 +118,8 @@ var cachedImage = new CachedImage() {
 </ContentPage>
 ```
 
+If you use XAML-only, the linker can remove transformations. Please refer to this to resolve it: https://github.com/luberda-molinet/FFImageLoading/issues/245
+
 ### TransformPlaceholders (`bool?`, default: `null`)'
 Indicates if transforms should be applied to placeholders. By default this value comes from `ImageService.Instance.Config.TransformPlaceholders`
 
