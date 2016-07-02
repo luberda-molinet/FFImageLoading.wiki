@@ -20,3 +20,4 @@ Welcome to the FFImageLoading wiki!
 
 - **Other**
   - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
+  - [Dev NuGet packages](https://github.com/luberda-molinet/FFImageLoading/wiki/Dev-NuGet-packages)
