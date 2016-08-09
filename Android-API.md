@@ -16,7 +16,7 @@ ImageService.Instance.LoadUrl(urlToImage).Into(_imageView);
 ## Resources
 If you don't know what are resources you can read [Xamarin resources documentation](https://developer.xamarin.com/guides/android/application_fundamentals/resources_in_android/part_1_-_android_resource_basics/).
 ```C#
-ImageService.Instance.LoadCompiledResource(fullPathToImage).Into(_imageView);
+ImageService.Instance.LoadCompiledResource(nameOfResource).Into(_imageView);
 ```
 
 ## Assets
