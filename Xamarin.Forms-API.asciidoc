@@ -26,6 +26,7 @@ var cachedImage = new CachedImage() {
 	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg"
 };
 ```
+
 ## XAML
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
