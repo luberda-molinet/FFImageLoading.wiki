@@ -8,7 +8,6 @@ CachedImageRenderer.Init();
 ```
 
 # Basic Example
-
 ## C# 
 ```C#
 var cachedImage = new CachedImage() {
@@ -51,29 +50,38 @@ https://github.com/molinch/FFImageLoading/tree/master/samples/ImageLoading.Forms
 ## Image Sources properties
 ### Source
 ImageSource property. It supports `UriImageSource`, `FileImageSource` and `StreamImageSource`.
+
 ### LoadingPlaceholder
 ImageSource property. If set, a loading placeholder is shown while loading. It supports `UriImageSource`, `FileImageSource` and `StreamImageSource`.
+
 ### ErrorPlaceholder
 ImageSource property. If set, if error occurs while loading image, an error placeholder is shown. It supports `UriImageSource`, `FileImageSource` and `StreamImageSource`.
+
 ## Image downloading properties
 ### RetryCount (`int`, default: `3`)
 If image download failed, or something wrong happened, it can be automatically retried. Defines retries count.
+
 ### RetryDelay (`int`, default: `250`)
 If image download failed, or something wrong happened, it can be automatically retried. Defines retry delay.
+
 ### CacheDuration (`Timespan `, default: `TimeSpan.FromDays(90)`)
 Defines how long file cache of downloaded image is valid.
-## Downsampling properties
 
+## Downsampling properties
 **DownSample always maintain original image aspect ratio.** If you set both `DownsampleWidth` and `DownsampleHeight`, one of them is ignored.
 
 ### DownsampleWidth (`int`, default: `0`)
 Resizes image to defined width in pixels (or DIP if `DownsampleUseDipUnits` property is set to `true`. If you set this property don't set `DownsampleHeight` as aspect ratio will be maintained.
+
 ### DownsampleHeight (`int`, default: `0`)
 Resizes image to defined height in pixels (or DIP if `DownsampleUseDipUnits` property is set to `true`. If you set this property don't set `DownsampleWidth ` as aspect ratio will be maintained.
+
 ### DownsampleUseDipUnits (`bool`, default: `false`)
 If set to `true`, `DownsampleWidth` and `DownsampleHeight` properties will use DIP units (device independent points).
+
 ### DownsampleToViewSize (`bool`, default: `false`)
 If set to `true` image will resize to an image view size. Please note: this could not work on some layouts (eg. absolute layouts without `RequestWidth`/`RequestWidthHeight` specified, LayoutOptions.Start, etc). Algorithm for choosing size: First `View.Width`/`View.Height` is checked, if it's `<= 0` it falls back to: `View.RequestWidth`/`View.RequestHeight`, if it's `<= 0` it falls back to using `DownsampleWidth`/`DownsampleHeight` properties. **It's not the best option for image views that have no initial size defined. For that you should use `DownsampleWidth` or `DownsampleHeight` properties and set your downsample size manually.**
+
 ## Transformations properties
 ### Transformations (`List<ITransformation>`, default: `null`)
 
@@ -98,6 +106,7 @@ var cachedImage = new CachedImage() {
 	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg"
 };
 ```
+
 ##### This transformation will transform source image to grayscale
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -127,8 +136,10 @@ Indicates if transforms should be applied to placeholders. By default this value
 ## Other properties
 ### TransparencyEnabled (`bool?`, default: `null`)
 On Android transparency is disabled by default. This feature is not yet implemented on iOS or Windows Phone. Transparency causes images to consume twice more memory. With this property you can enable transparency for a view. Please note: Some transformations force transparency (like `CircleTransformation`) even when this option is disabled.
+
 ### FadeAnimationEnabled (`bool?`, default: `null`)
 Sets if fade animation on image loading should be enabled or disabled.
+
 ### CacheKeyFactory
 Gets or sets the cache custom key factory. More here: [Custom cache keys](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-Advanced#custom-cache-keys)
 
@@ -136,13 +147,14 @@ Gets or sets the cache custom key factory. More here: [Custom cache keys](https:
 ## Instance methods
 ### Cancel()
 Cancels image loading.
+
 ### GetImageAsJpgAsync(int quality = 90, int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as JPG byte array.
+
 ### GetImageAsPngAsync(int desiredWidth = 0, int desiredHeight = 0)
 Gets the currently visible image as PNG byte array.
 
 ## Clear cache
-
 ### Single item
 For a single item some static methods exists directly on CachedImage.
 
@@ -165,7 +177,9 @@ For multiple items please read `ImageService` section: https://github.com/luberd
 # Events
 ### Success
 Occurs after every image loading success. Returns: original ImageSize, `LoadingResult`
+
 ### Error
 Occurs after every image loading error. Returns: `Exception`
+
 ### Finish
 Occurs after every image loading. Returns: `IScheduledWork`
