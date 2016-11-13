@@ -1,0 +1,34 @@
+# SVG support now working (Preview)
+
+SVG files are now working and support every FFImageLoading's feature. For now, only Android / iOS is added, but adding Windows is just a matter of configuration. It uses SkiaSharp for rendering.
+
+### Xamarin.Forms
+
+It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use a custom `SvgImageSource` which enables SVG support. Please notice, that it has optional parameters for controlling renderered SVG size (automatic by default) IMPORTANT: Your projects also must reference `System.Xml.Linq`.
+
+From code:
+
+```C#
+source = SvgImageSource.FromFile("image.svg")
+source = SvgImageSource.FromUri("http://example.com/image.svg")
+// etc...
+```
+
+Or use a provided converter (eg. when using XAML):
+
+```XAML
+Source="{Binding image.svg, Converter={StaticResource SvgImageSourceConverter}}"
+```
+
+### Native
+
+When loading images you have to configure custom data resolver which enables SVG support:
+
+```C#
+ImageService.Instance
+			.LoadFile("image.svg")
+			.LoadingPlaceholder("placeholder.svg")
+			.WithCustomDataResolver(new SvgDataResolver(200, 0, true))
+			.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(200, 0, true))
+			.Into(imageView);
+```
