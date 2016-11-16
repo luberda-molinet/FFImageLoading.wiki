@@ -72,7 +72,7 @@ In order to avoid application crash, you should reclaim memory in low memory sit
 ```c#
 public override void OnTrimMemory([GeneratedEnum] TrimMemory level)
 {
-	**ImageService.Instance.InvalidateMemoryCache();**
+	ImageService.Instance.InvalidateMemoryCache();
 	GC.Collect(GC.MaxGeneration, GCCollectionMode.Forced);
 	base.OnTrimMemory(level);
 }
