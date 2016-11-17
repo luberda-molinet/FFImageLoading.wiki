@@ -80,6 +80,18 @@ public override void OnTrimMemory([GeneratedEnum] TrimMemory level)
 For apps that use a lot of images, to have a all of them in memory you should use android:largeHeap="true" in AndroidManifest.xml.
 Memory usage fine tuning can be made by adding mono config parameters as stated [here](https://developer.xamarin.com/guides/android/advanced_topics/garbage_collection/#Configuration).
 
+Be aware that when Java native code destroys ImageView, it does not call Dispose, so if you want to remove an image from memory cache, you have to override JavaFinalize in your custom ImageView control (or custom ImageViewAsync).
+
+```c#
+protected override void JavaFinalize()
+{
+	SetImageDrawable(null);
+	SetImageBitmap(null);
+	ImageService.Instance.InvalidateCacheEntryAsync(this.DataLocationUri, FFImageLoading.Cache.CacheType.Memory);
+	base.JavaFinalize();
+}
+```
+
 ## Single item
 A single item can be removed from cache by awaiting:
 ```c#
