@@ -32,3 +32,31 @@ ImageService.Instance
 			.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(200, 0, true))
 			.Into(imageView);
 ```
+
+You can also load svg image from string:
+
+```C#
+	var svgString = @"<svg...";
+
+	using (var ms = new MemoryStream())
+	{
+		var sw = new StreamWriter(ms, new UnicodeEncoding());
+		try
+		{
+			sw.Write(svgString);
+			sw.Flush();//otherwise you are risking empty stream
+			ms.Seek(0, SeekOrigin.Begin);
+
+			ImageService.Instance
+				   .LoadStream(ct => Task.FromResult<Stream>(new MemoryStream(Encoding.Default.GetBytes(svgString))))
+				   .LoadingPlaceholder(placeHolderPath)
+				   .WithCustomDataResolver(new SvgDataResolver(64, 0, true))
+				   .WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(64, 0, true))
+		           .Into(imageView);
+		}
+		finally
+		{
+			sw.Dispose();
+		}
+	}
+```
