@@ -1,6 +1,6 @@
 # SVG support now working (Preview)
 
-SVG files are now working and support every FFImageLoading's feature. For now, only Android / iOS is added, but adding Windows is just a matter of configuration. It uses SkiaSharp for rendering.
+SVG files are now working and support every FFImageLoading's feature. It uses SkiaSharp for rendering.
 
 ### Xamarin.Forms
 
