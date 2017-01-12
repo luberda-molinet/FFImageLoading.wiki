@@ -36,7 +36,7 @@ ImageService.Instance
 You can also load svg image from string:
 
 ```C#
-	var svgString = @"<svg...";
+	var svgString = @"<svg><rect width=""30"" height=""30"" style=""fill:blue"" /></svg>";
 
 	ImageService.Instance
 		.LoadStream(ct => Task.FromResult<Stream>(new MemoryStream(Encoding.Default.GetBytes(svgString))))
@@ -44,4 +44,15 @@ You can also load svg image from string:
 		.WithCustomDataResolver(new SvgDataResolver(64, 0, true))
 		.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(64, 0, true))
 		.Into(imageView);
+```
+
+Converting svg string into UIImage:
+
+```C#
+	var svgString = @"<svg><rect width=""30"" height=""30"" style=""fill:blue"" /></svg>";
+
+	UIImage img = await ImageService.Instance
+		.LoadStream(ct => Task.FromResult<Stream>(new MemoryStream(Encoding.Default.GetBytes(svgString))))
+		.WithCustomDataResolver(new SvgDataResolver(64, 0, true))
+		.AsUIImageAsync();
 ```
