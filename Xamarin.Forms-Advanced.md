@@ -15,6 +15,7 @@ public class MyCustomCell : ViewCell
 
 	protected override void OnBindingContextChanged()
 	{
+		// you can also put cachedImage.Source = null; to prevent showing old images occasionally
 		var item = BindingContext as Item;
 
 		if (item == null)
