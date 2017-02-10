@@ -23,7 +23,7 @@ namespace MyNamespace
         protected override async Task<HttpResponseMessage> GetAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
             request.Headers.Add("Authorization", "Bearer " + token);
-            return await base.SendAsync(request, cancellationToken).ConfigureAwait(false);
+            return await base.GetAsync(request, cancellationToken).ConfigureAwait(false);
         }
     }
 }
