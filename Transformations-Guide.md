@@ -1,5 +1,7 @@
 # Transformations
 
+Xamarin.Forms Transformations examples here: https://github.com/luberda-molinet/FFImageLoading/tree/master/samples/ImageLoading.Forms.Sample/Shared/Pages/Transformations
+
 ## BlurredTransformation
 
 ```C#
@@ -147,3 +149,11 @@ public SepiaTransformation()
 ```
 
 [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_SepiaTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_SepiaTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_SepiaTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_SepiaTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_SepiaTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Windows_SepiaTransformation.png)
+
+```C#
+public TintTransformation()
+```
+
+NOTE: It's advised to use it with `EnableSolidColor` property set to `true` (it changes transformations behaviour entirely, probably more desired one).
+
+[![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_TintTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/Android_TintTransformation.png) [![](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_TintTransformation_Thumb.jpg)](https://raw.githubusercontent.com/molinch/FFImageLoading/master/samples/Screenshots/Transformations/iOS_TintTransformation.png) [![]
