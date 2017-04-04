@@ -17,7 +17,7 @@ source = SvgImageSource.FromUri("http://example.com/image.svg")
 Or use a provided converter (eg. when using XAML):
 
 ```XAML
-Source="{Binding image.svg, Converter={StaticResource SvgImageSourceConverter}}"
+Source="{Binding SvgFileName, Converter={StaticResource SvgImageSourceConverter}}"
 ```
 
 ### Native
