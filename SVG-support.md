@@ -1,4 +1,4 @@
-# SVG support now working (Preview)
+# SVG support
 
 SVG files are now working and support every FFImageLoading's feature. It uses SkiaSharp for rendering.
 
