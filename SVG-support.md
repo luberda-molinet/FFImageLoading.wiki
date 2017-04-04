@@ -4,7 +4,21 @@ SVG files are now working and support every FFImageLoading's feature. It uses Sk
 
 ### Xamarin.Forms
 
-It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use a custom `SvgImageSource` which enables SVG support. Please notice, that it has optional parameters for controlling renderered SVG size (automatic by default) IMPORTANT: Your projects also must reference `System.Xml.Linq`.
+It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCachedImage` instead `CachedImage`:
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="FFImageLoading.Forms.Sample.SvgSamplePage"
+		xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms">
+
+	<ContentPage.Content>
+		<ffimageloadingsvg:SvgCachedImage WidthRequest="200" HeightRequest="200" Source="sample.svg"/>	
+	</ContentPage.Content>
+</ContentPage>
+
+```
+
+More advanced scenarios: use a custom `SvgImageSource` which enables SVG support. Please notice, that it has optional parameters for controlling renderered SVG size (automatic by default) IMPORTANT: Your projects also must reference `System.Xml.Linq`.
 
 From code:
 
