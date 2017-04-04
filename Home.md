@@ -2,6 +2,7 @@ Welcome to the FFImageLoading wiki!
 - **General**
   - [Fluent Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
   - [Native Http handlers = better performance](https://github.com/luberda-molinet/FFImageLoading/wiki/Native-Http-handlers-=-better-performance)
+  - [FAQ - Frequently asked questions](https://github.com/luberda-molinet/FFImageLoading/wiki/FAQ/)
 
 - **Android, iOS, Windows Phone**
   - [Common API](https://github.com/molinch/FFImageLoading/wiki/API)
