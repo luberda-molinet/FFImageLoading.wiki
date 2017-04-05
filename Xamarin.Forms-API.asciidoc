@@ -12,6 +12,8 @@ CachedImageRenderer.Init();
 If your UWP app is referencing multiple assemblies (for example third party control libraries, or your application itself is split into multiple PCLs), Xamarin.Forms may be unable to load objects from those assemblies (such as custom renderers). This might occur when using the Compile with .NET Native tool chain which is an option for UWP apps in the Properties > Build > General window for the project. You can fix this by using a UWP-specific overload of the Forms.Init call in App.xaml.cs as shown in the code below:
 
 ```C#
+using System.Reflection;
+...
 var assembliesToInclude = new List<Assembly>()
 {
 	typeof(CachedImage).GetTypeInfo().Assembly,
