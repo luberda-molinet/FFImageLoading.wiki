@@ -24,3 +24,6 @@ Welcome to the FFImageLoading wiki!
 - **Other**
   - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
   - [Dev NuGet packages](https://github.com/luberda-molinet/FFImageLoading/wiki/Dev-NuGet-packages)
+
+- **Opensource components using FFImageLoading**
+  - [NativeCell](https://github.com/muak/FFNativeCell), [wiki entry in Japanese](http://kamusoft.hatenablog.jp/entry/2017/05/08/204556)
