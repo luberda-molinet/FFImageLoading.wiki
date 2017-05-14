@@ -26,4 +26,4 @@ Welcome to the FFImageLoading wiki!
   - [Dev NuGet packages](https://github.com/luberda-molinet/FFImageLoading/wiki/Dev-NuGet-packages)
 
 - **Opensource components using FFImageLoading**
-  - [NativeCell](https://github.com/muak/FFNativeCell), [wiki entry in Japanese](http://kamusoft.hatenablog.jp/entry/2017/05/08/204556)
+  - [NativeCell](https://github.com/muak/FFNativeCell), High performance Xamarin Forms ListView cell for Android (using custom renderer) [wiki entry in Japanese](http://kamusoft.hatenablog.jp/entry/2017/05/08/204556)
