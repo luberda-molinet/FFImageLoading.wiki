@@ -13,6 +13,10 @@ It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCa
 
 	<ContentPage.Content>
 		<ffimageloadingsvg:SvgCachedImage WidthRequest="200" HeightRequest="200" Source="sample.svg"/>	
+
+		<!-- SECOND APPROACH (PCL EmbeddedResource): -->
+		<ffimageloadingsvg:SvgCachedImage WidthRequest="200" HeightRequest="200" Source="resource://FFImageLoading.Forms.Sample.Resources.sample.svg"/>  
+            
 	</ContentPage.Content>
 </ContentPage>
 
