@@ -19,3 +19,4 @@ Native:
 ```C#
 ImageService.Instance.LoadFile(null).Into(imageView);
 ```
+## I try FFImageloading with gif in my Xamarin.forms projects in Android device work very well, but in device iOS the gif is very slow why?
