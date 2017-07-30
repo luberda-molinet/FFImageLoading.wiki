@@ -22,7 +22,7 @@ It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCa
 
 ```
 
-You can specify different assembly with following format: `resource://FFImageLoading.Forms.Sample.Resources.sample.svg?assembly=[ASSEMBLY FULL NAME]`
+When loading from embedded resources, you can specify different assembly with following format: `resource://FFImageLoading.Forms.Sample.Resources.sample.svg?assembly=[ASSEMBLY FULL NAME]`
 
 More advanced scenarios: use a custom `SvgImageSource` which enables SVG support. Please notice, that it has optional parameters for controlling renderered SVG size (automatic by default) IMPORTANT: Your projects also must reference `System.Xml.Linq`.
 
