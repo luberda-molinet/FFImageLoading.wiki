@@ -76,3 +76,15 @@ Converting svg string into UIImage:
 		.WithCustomDataResolver(new SvgDataResolver(64, 0, true))
 		.AsUIImageAsync();
 ```
+
+### SVG string replacement (including colors)
+
+You can replace svg string by using `Dictionary<string, string>` replacement map. 
+
+#### Xamarin.Forms
+
+Specify / bind `ReplaceStringMap` parameter of `SvgCachedImage` object OR provide optional `replaceStringMap` parameter in `SvgImageSource` methods. 
+
+#### Native
+
+Provide `replaceStringMap` parameter in `SvgDataResolver` constructor. 
