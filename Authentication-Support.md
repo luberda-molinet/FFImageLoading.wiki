@@ -12,7 +12,7 @@ namespace MyNamespace
 {
     public class AuthenticatedHttpImageClientHandler : HttpClientHandler
     {
-        private readonly Func<Task<string>> _getToken;`
+        private readonly Func<Task<string>> _getToken;
 
         public AuthenticatedHttpImageClientHandler(Func<Task<string>> getToken)
         {
@@ -22,7 +22,7 @@ namespace MyNamespace
 
         protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
-            request.Headers.Add("Authorization", "Bearer " + token);
+            request.Headers.Add("Authorization", "Bearer " + _getToken.Invoke());
             return await base.SendAsync(request, cancellationToken).ConfigureAwait(false);
         }
     }
