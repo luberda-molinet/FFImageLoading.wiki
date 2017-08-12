@@ -3,6 +3,7 @@ Welcome to the FFImageLoading wiki!
   - [Fluent Syntax](https://github.com/molinch/FFImageLoading/wiki/Fluent-Syntax)
   - [Native Http handlers = better performance](https://github.com/luberda-molinet/FFImageLoading/wiki/Native-Http-handlers-=-better-performance)
   - [SVG support](https://github.com/luberda-molinet/FFImageLoading/wiki/SVG-support)
+  - [Data URLs support - including Base64] (https://github.com/luberda-molinet/FFImageLoading/wiki/Data-URL-support-(including-base64))
   - [FAQ - Frequently asked questions](https://github.com/luberda-molinet/FFImageLoading/wiki/FAQ/)
 
 - **Android, iOS, Windows Phone**
@@ -22,7 +23,6 @@ Welcome to the FFImageLoading wiki!
   - [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
 
 - **Other**
-  - [Data URLs support (including Base64)] (https://github.com/luberda-molinet/FFImageLoading/wiki/Data-URL-support-(including-base64))
   - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
   - [Dev NuGet packages](https://github.com/luberda-molinet/FFImageLoading/wiki/Dev-NuGet-packages)
 
