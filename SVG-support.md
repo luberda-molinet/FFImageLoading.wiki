@@ -2,6 +2,16 @@
 
 SVG files are now working and support every FFImageLoading's feature. It uses SkiaSharp for rendering. If SVG file isn't loading, try to optimise file first using this: https://jakearchibald.github.io/svgomg/ (or cmd only https://github.com/svg/svgo and add it to your pre-build scripts)
 
+### Data URLs support
+
+FFImageLoading now supports loading data as `data:` urls or plain SVG.
+
+- `data:image/svg+xml,[BASE_64_ENCODED_SVG_FILE]`
+- `<SVG>[SVG_FILE_CONTENT</SVG>`
+- `data:image/svg+xml,<SVG>[SVG_FILE_CONTENT</SVG>`
+
+Read more here:
+
 ### Xamarin.Forms
 
 It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCachedImage` instead `CachedImage`:
