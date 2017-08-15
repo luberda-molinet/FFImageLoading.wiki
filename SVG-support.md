@@ -6,9 +6,9 @@ SVG files are now working and support every FFImageLoading's feature. It uses Sk
 
 FFImageLoading now supports loading data as `data:` urls or plain SVG.
 
-- `data:image/svg+xml,[BASE_64_ENCODED_SVG_FILE]`
-- `<SVG>[SVG_FILE_CONTENT</SVG>`
-- `data:image/svg+xml,<SVG>[SVG_FILE_CONTENT</SVG>`
+- `data:image/svg+xml;base64,[BASE64ENCODEDSVGFILE]`
+- `<SVG>NOT_ENCODED_SVGFILECONTENT</SVG>`
+- `data:image/svg+xml,<SVG>[NOT_ENCODED_SVGFILECONTENT</SVG>`
 
 Read more here:
 
