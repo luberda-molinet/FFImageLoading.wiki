@@ -1,4 +1,4 @@
-Following urls will work fine when `Url` `ImageSource` is used: 
+Following uri formats are supported
 
 ## Data Uri support
 
