@@ -32,6 +32,8 @@ More info here: https://developer.xamarin.com/guides/xamarin-forms/user-interfac
 
 # Using ImageSource.FromResource method
 
+It's better to use `EmbeddedResourceImageSource` which has a better performance and lets you to avoid a lot of issues.
+
 If you use `ImageSource.FromResource("ProjectName.Resources.image.png");` PLEASE also set a custom cache key. See this: https://github.com/luberda-molinet/FFImageLoading/issues/696
 
 # ImageService.Instance.Initialize() method
