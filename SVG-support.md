@@ -69,7 +69,7 @@ You can also load svg image from string:
 	var svgString = @"<svg><rect width=""30"" height=""30"" style=""fill:blue"" /></svg>";
 
 	ImageService.Instance
-		.LoadUrl(svgString)
+		.LoadString(svgString)
 		.LoadingPlaceholder(placeHolderPath)
 		.WithCustomDataResolver(new SvgDataResolver(64, 0, true))
 		.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(64, 0, true))
@@ -82,7 +82,7 @@ Converting svg string into UIImage:
 	var svgString = @"<svg><rect width=""30"" height=""30"" style=""fill:blue"" /></svg>";
 
 	UIImage img = await ImageService.Instance
-		.LoadUrl(svgString)
+		.LoadString(svgString)
 		.WithCustomDataResolver(new SvgDataResolver(64, 0, true))
 		.AsUIImageAsync();
 ```
