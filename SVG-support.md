@@ -16,7 +16,21 @@ Read more here:
 
 It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCachedImage` instead `CachedImage`. To avoid linking issues (type not found exceptions), please reference `SvgCachedImage` in platform specific project: 
 
-![](https://user-images.githubusercontent.com/30299895/31165587-55cacc28-a8f4-11e7-9ef1-6fd098f52791.png)
+```C#
+    public partial class AppDelegate : global::Xamarin.Forms.Platform.iOS.FormsApplicationDelegate
+    {
+        public override bool FinishedLaunching(UIApplication app, NSDictionary options)
+        {
+            global::Xamarin.Forms.Forms.Init();
+
+            CachedImageRenderer.Init();
+            var ignore = typeof(SvgCachedImage);
+            LoadApplication(new App());
+
+            return base.FinishedLaunching(app, options);
+        }
+    }
+```
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
