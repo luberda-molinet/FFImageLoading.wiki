@@ -14,7 +14,9 @@ Read more here:
 
 ### Xamarin.Forms
 
-It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCachedImage` instead `CachedImage`:
+It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCachedImage` instead `CachedImage`. To avoid linking issues (type not found exceptions), please reference `SvgCachedImage` in platform specific project: 
+
+![](https://user-images.githubusercontent.com/30299895/31165587-55cacc28-a8f4-11e7-9ef1-6fd098f52791.png)
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
