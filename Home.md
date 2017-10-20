@@ -6,6 +6,7 @@ Welcome to the FFImageLoading wiki!
   - [SVG support](https://github.com/luberda-molinet/FFImageLoading/wiki/SVG-support)
   - [Data & Embedded Resources URLs support - including Base64](https://github.com/luberda-molinet/FFImageLoading/wiki/Data-URL-&-Embedded-Resources-support-(including-base64))
   - [FAQ - Frequently asked questions](https://github.com/luberda-molinet/FFImageLoading/wiki/FAQ/)
+  - [Unit Testing - how to enable mock platform](https://github.com/luberda-molinet/FFImageLoading/wiki/Unit-Testing----how-to-enable)
 
 - **Android, iOS, Windows Phone**
   - [Common API](https://github.com/molinch/FFImageLoading/wiki/API)
