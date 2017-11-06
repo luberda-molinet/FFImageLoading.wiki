@@ -112,7 +112,7 @@ ImageService.Instance.InvalidateMemoryCache();
 ```
 Or, for disk cache only:
 ```c#
-await ImageService.Instance. InvalidateDiskCacheAsync();
+await ImageService.Instance.InvalidateDiskCacheAsync();
 ```
 
 # Scroll high performances
