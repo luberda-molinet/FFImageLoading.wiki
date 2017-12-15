@@ -10,6 +10,7 @@ Welcome to the FFImageLoading wiki!
 
 - **Android, iOS, Windows Phone**
   - [Common API](https://github.com/molinch/FFImageLoading/wiki/API)
+  - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
   - [Android Specificities](https://github.com/molinch/FFImageLoading/wiki/Android-API)
   - [iOS Specificities](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
   - [Windows Specificities](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
@@ -25,7 +26,6 @@ Welcome to the FFImageLoading wiki!
   - [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
 
 - **Other**
-  - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
   - [Dev NuGet packages](https://github.com/luberda-molinet/FFImageLoading/wiki/Dev-NuGet-packages)
 
 - **Opensource components using FFImageLoading**
