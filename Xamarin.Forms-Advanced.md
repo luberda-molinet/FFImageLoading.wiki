@@ -32,10 +32,10 @@ More info here: https://developer.xamarin.com/guides/xamarin-forms/user-interfac
 
 # Using ImageSource.FromStream (StreamImageSource):
 
-Use custom cache key factory + custom `StreamImageSource` subclass which has a `Key` property. **This will allow FFImageLoading to use memory cache properly, without it, no images would be reused.**
-
-- [CustomStreamImageSource](https://github.com/luberda-molinet/FFImageLoading/blob/master/samples/ImageLoading.Forms.Sample/Shared/Pages/ByteArrayListPageModel.cs#L120-L123) 
-- [CustomCacheKeyFactory](https://github.com/luberda-molinet/FFImageLoading/blob/master/samples/ImageLoading.Forms.Sample/Shared/Pages/ByteArrayListPageCell.xaml.cs#L12-L26)
+- Use custom cache key factory + custom `StreamImageSource` subclass which has a `Key` property. **This will allow FFImageLoading to use memory cache properly, without it, no images would be reused.**
+  - [CustomStreamImageSource](https://github.com/luberda-molinet/FFImageLoading/blob/master/samples/ImageLoading.Forms.Sample/Shared/Pages/ByteArrayListPageModel.cs#L120-L123) 
+  - [CustomCacheKeyFactory](https://github.com/luberda-molinet/FFImageLoading/blob/master/samples/ImageLoading.Forms.Sample/Shared/Pages/ByteArrayListPageCell.xaml.cs#L12-L26)
+- If your source is a byte array, reuse the same array: `ImageSource.FromStream(async (token) => new MemoryStream(byteArrayWhichIsReusedMultipleTimes))`
 
 # Using ImageSource.FromResource method
 
