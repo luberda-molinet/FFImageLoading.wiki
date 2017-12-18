@@ -30,6 +30,10 @@ public class MyCustomCell : ViewCell
 
 More info here: https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/performance/#RecycleElement
 
+# Using ImageSource.FromStream (StreamImageSource):
+
+Use custom cache key factory + custom `StreamImageSource` subclass which has a `Key` property [sample1](https://github.com/luberda-molinet/FFImageLoading/blob/master/samples/ImageLoading.Forms.Sample/Shared/Pages/ByteArrayListPageModel.cs#L120-L123) [sample2](https://github.com/luberda-molinet/FFImageLoading/blob/master/samples/ImageLoading.Forms.Sample/Shared/Pages/ByteArrayListPageCell.xaml.cs#L12-L26). **This will allow FFImageLoading to use memory cache properly, without it, no images would be reused. **
+
 # Using ImageSource.FromResource method
 
 It's better to use `EmbeddedResourceImageSource` which has a better performance and lets you to avoid a lot of issues.
