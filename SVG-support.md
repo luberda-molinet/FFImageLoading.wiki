@@ -105,7 +105,8 @@ Converting svg string into UIImage:
 
 ### SVG string replacement (including colors)
 
-You can replace svg string by using `Dictionary<string, string>` replacement map. 
+- You can replace svg string by using `Dictionary<string, string>` replacement map. 
+- You can use Regex.Replace, just set dictionary item key to: `regex:[your regex expression here]`
 
 #### Xamarin.Forms
 
