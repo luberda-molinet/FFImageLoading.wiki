@@ -1,6 +1,12 @@
 FFImageLoading for Forms provides `CachedImage` - a direct `Image` class replacement. It's used just the same but it has some additional properties.
+## Step 1
+Add the following NuGet packages to every project in your solution.
+Xamarin.FFImageLoading.Forms
+Xamarin.FFImageLoading.Svg.Forms
+Xamarin.FFImageLoading.Transformations
 
-## Important
+
+## Step 2 (Important)
 You must add this line to your platform specific project (`AppDelegate.cs`, `MainActivity.cs`, etc) before you use FFImageLoading:
 
 ```C#
