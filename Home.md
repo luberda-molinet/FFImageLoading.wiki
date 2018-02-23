@@ -26,6 +26,7 @@ Welcome to the FFImageLoading wiki!
   - [Custom Transformations Guide](https://github.com/molinch/FFImageLoading/wiki/Custom-Transformations-Guide)
 
 - **Other**
+  - [MvvmCross](https://github.com/luberda-molinet/FFImageLoading/wiki/MvvmCross)
   - [Dev NuGet packages](https://github.com/luberda-molinet/FFImageLoading/wiki/Dev-NuGet-packages)
 
 - **Opensource components using FFImageLoading**
