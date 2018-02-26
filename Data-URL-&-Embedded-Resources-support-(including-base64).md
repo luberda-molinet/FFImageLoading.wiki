@@ -11,3 +11,14 @@ Following uri formats are supported
 
 - `resource://{resourceName}`
 - `resource://{resourceName}?assembly={Uri.EscapeUriString(resourceAssembly.FullName)}";`
+
+
+## Xamarin.Forms
+
+You can also use built-in ImageSource implementations: 
+
+```
+new EmbeddedResourceImageSource(resourceName)
+new EmbeddedResourceImageSource(esourceName, assembly)
+new DataUrlImageSource(string dataUrl)
+```
