@@ -19,6 +19,6 @@ You can also use built-in ImageSource implementations:
 
 ```
 new EmbeddedResourceImageSource(resourceName)
-new EmbeddedResourceImageSource(esourceName, assembly)
+new EmbeddedResourceImageSource(resourceName, assembly)
 new DataUrlImageSource(string dataUrl)
 ```
