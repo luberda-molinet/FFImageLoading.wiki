@@ -12,6 +12,8 @@ Following uri formats are supported
 - `resource://{resourceName}`
 - `resource://{resourceName}?assembly={Uri.EscapeUriString(resourceAssembly.FullName)}";`
 
+https://stackoverflow.com/questions/658446/how-do-i-find-the-fully-qualified-name-of-an-assembly
+
 
 ## Xamarin.Forms
 
