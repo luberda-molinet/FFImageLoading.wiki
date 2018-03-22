@@ -50,6 +50,8 @@ It's very easy, just add `Xamarin.FFImageLoading.Svg.Forms` nuget and use `SvgCa
 
 When loading from embedded resources, you can specify different assembly with following format: `resource://FFImageLoading.Forms.Sample.Resources.sample.svg?assembly=[ASSEMBLY FULL NAME]`
 
+https://stackoverflow.com/questions/658446/how-do-i-find-the-fully-qualified-name-of-an-assembly
+
 More advanced scenarios: use a custom `SvgImageSource` which enables SVG support. Please notice, that it has optional parameters for controlling renderered SVG size (automatic by default) IMPORTANT: Your projects also must reference `System.Xml.Linq`.
 
 From code:
