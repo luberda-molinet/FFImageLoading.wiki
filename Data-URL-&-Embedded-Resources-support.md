@@ -1,0 +1,1 @@
+file:///C:/SvgTry/SvgTry/SvgTry.Android/Resources/drawable/handPointer.svg
