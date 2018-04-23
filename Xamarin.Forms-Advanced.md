@@ -19,7 +19,10 @@ public class MyCustomCell : ViewCell
 		var item = BindingContext as Item;
 
 		if (item == null)
+		{
+			cachedImage.Source = null;
 			return;
+		}
 
 		cachedImage.Source = item.ImageUrl;
 
