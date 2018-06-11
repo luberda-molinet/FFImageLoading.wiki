@@ -18,7 +18,7 @@ Welcome to the FFImageLoading wiki!
   - [Authentication support](https://github.com/molinch/FFImageLoading/wiki/Authentication-Support)
 
 - **Xamarin.Forms**
-  - [Xamarin.Forms API](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-API)
+  - [Xamarin.Forms - API & Tutorial](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-API)
   - [Xamarin.Forms Advanced](https://github.com/molinch/FFImageLoading/wiki/Xamarin.Forms-Advanced)
 
 - **Transformations**
