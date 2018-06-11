@@ -117,3 +117,28 @@ Specify / bind `ReplaceStringMap` parameter of `SvgCachedImage` object OR provid
 #### Native
 
 Provide `replaceStringMap` parameter in `SvgDataResolver` constructor. 
+
+### Example replacing fill color
+Before creating a ReplaceStringMap, always check the SVG for how the structure is. For example they might use the "fill=" attribute or the CSS style "style="fill: rgb(0, 0, 0);" in it. The replace the latter, please see the code below as an exampe. Setting the ReplaceStringMap property automatically refreshes the image if you want to change colors dynamically.
+
+```
+var dict = new Dictionary<string, string>();
+dict.Add("fill: rgb(0, 0, 0);", GetRGBFill(myXamarinColor));
+
+var icon = new SvgCachedImage
+{
+     ReplaceStringMap = dict,
+     Source = source,
+};
+```
+And a small helper to do the replacement:
+
+```
+public static string GetRGBFill(Xamarin.Forms.Color color)
+{
+     var red = (int)(color.R * 255);
+     var green = (int)(color.G * 255);
+     var blue = (int)(color.B * 255);
+     var rgbFill = $"fill: rgb({red},{green},{blue});";
+     return rgbFill;
+}
