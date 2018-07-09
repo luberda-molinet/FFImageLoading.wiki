@@ -134,5 +134,31 @@ _myListView.ScrollStateChanged += (object sender, ScrollStateChangedEventArgs sc
 };
 ```
 
+### RecyclerView
+Need to add custom [listener for scroll event](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.html#addonscrolllistener):
+```csharp
+myRecyclerView.AddOnScrollListener(new CustomScrollListener());
+```
+```csharp
+class CustomScrollListener : RecyclerView.OnScrollListener
+{
+    public override void OnScrollStateChanged(RecyclerView recyclerView, int newState)
+    {
+        base.OnScrollStateChanged(recyclerView, newState);
+
+        switch (newState)
+        {
+            case RecyclerView.ScrollStateDragging:
+                ImageService.Instance.SetPauseWork(true);
+                break;
+
+            case RecyclerView.ScrollStateIdle:
+                ImageService.Instance.SetPauseWork(false);
+                break;
+        }
+    }
+}
+```
+
 # Custom loading logic
 Customizing the loading logic is very easy: inherit from ImageLoaderTask, put your own logic, and then pass the instance to ImageService: `ImageService.Instance.LoadImage(customImageTask)`.
