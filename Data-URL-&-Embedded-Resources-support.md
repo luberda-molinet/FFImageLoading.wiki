@@ -1,0 +1,1 @@
+https://www.flaticon.com/free-icon/memory_969425#term=memory%20ram&page=1&position=6
