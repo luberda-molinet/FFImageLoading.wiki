@@ -10,6 +10,7 @@ Xamarin.FFImageLoading.Transformations
 ## Step 2 (Important)
 You must add this line to your platform specific project (`AppDelegate.cs`, `MainActivity.cs`, etc) before you use FFImageLoading:
 
+if you're using iOS:
 ```C#
 FFImageLoading.Forms.Platform.CachedImageRenderer.Init();           
 ```
