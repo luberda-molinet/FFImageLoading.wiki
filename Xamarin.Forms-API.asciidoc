@@ -48,7 +48,7 @@ var cachedImage = new CachedImage() {
 	DownsampleToViewSize = true,
 	RetryCount = 0,
 	RetryDelay = 250,
-	TransparencyEnabled = false,
+	BitmapOptimizations = false,
 	LoadingPlaceholder = "loading.png",
 	ErrorPlaceholder = "error.png",
 	Source = "http://loremflickr.com/600/600/nature?filename=simple.jpg"
@@ -163,7 +163,7 @@ If you use XAML-only, the linker can remove transformations. Please refer to thi
 Indicates if transforms should be applied to placeholders. By default this value comes from `ImageService.Instance.Config.TransformPlaceholders`
 
 ## Other properties
-### TransparencyEnabled (`bool?`, default: `null`)
+### BitmapOptimizations (`bool?`, default: `null`)
 On Android transparency is disabled by default. This feature is not yet implemented on iOS or Windows Phone. Transparency causes images to consume twice more memory. With this property you can enable transparency for a view. Please note: Some transformations force transparency (like `CircleTransformation`) even when this option is disabled.
 
 ### FadeAnimationEnabled (`bool?`, default: `null`)
