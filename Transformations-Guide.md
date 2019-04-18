@@ -133,7 +133,7 @@ public RotateTransformation(double degrees, bool ccw, bool resize)
 ## RoundedTransformation
 
 ```C#
-public RoundedTransformation(double radius
+public RoundedTransformation(double radius)
 
 public RoundedTransformation(double radius, double cropWidthRatio, double cropHeightRatio)
 
