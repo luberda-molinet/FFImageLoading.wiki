@@ -1,4 +1,6 @@
-# Usage in ListView with ListViewCachingStrategy.RecycleElement enabled
+# Usage in ListView with a lot of elements and ListViewCachingStrategy.RecycleElement enabled (default)
+
+// EDIT Since XF 3.0 you could also use `BindingMode.OneTime` to have similar effect. 
 
 If you use `CachedImage` views inside ViewCells used by ListViews with `ListViewCachingStrategy.RecycleElement` enabled, don't rely on bindings for setting the `Source` property (they are so slow!) - please use ViewCell's `OnBindingContextChanged` override of a ViewCell implementation to update it, avoiding loading images to wrong views. Example:
 
