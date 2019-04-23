@@ -68,7 +68,7 @@ Or use a provided converter (eg. when using XAML):
 Source="{Binding SvgFileName, Converter={StaticResource SvgImageSourceConverter}}"
 ```
 
-### Native
+### Xamarin.Android
 
 When loading images you have to configure custom data resolver which enables SVG support:
 
@@ -93,6 +93,8 @@ You can also load svg image from string:
 		.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(64, 0, true))
 		.Into(imageView);
 ```
+
+### Xamarin.iOS
 
 Converting svg string into UIImage:
 
