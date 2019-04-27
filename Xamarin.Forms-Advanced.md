@@ -1,6 +1,6 @@
-# IImageViewHandler to use FFImageLoading in `Xamarin.Forms.Image` views.
+# IImageViewHandler to use FFImageLoading in `Xamarin.Forms.Image` views. 
 
-https://github.com/roubachof/Xamarin.Forms.ImageSourceHandlers
+https://github.com/roubachof/Xamarin.Forms.ImageSourceHandlers (thanks to @roubachof)
 
 # Usage in ListView with a lot of elements and ListViewCachingStrategy.RecycleElement enabled (default)
 
