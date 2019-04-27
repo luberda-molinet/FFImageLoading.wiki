@@ -1,3 +1,7 @@
+# IImageViewHandler to use FFImageLoading in `Xamarin.Forms.Image` views.
+
+https://github.com/roubachof/Xamarin.Forms.ImageSourceHandlers
+
 # Usage in ListView with a lot of elements and ListViewCachingStrategy.RecycleElement enabled (default)
 
 // EDIT Since XF 3.0 you could also use `BindingMode.OneTime` to have similar effect. 
