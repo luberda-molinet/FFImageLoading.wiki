@@ -5,6 +5,16 @@ These are defined per platform: [Android](https://github.com/molinch/FFImageLoad
 # Callbacks
 In order to be notified when the image is successfully loaded or when there were errors:
 
+### Note by default callback are executed on background thread, you can change it with a custom config: 
+
+```C#
+var config = new FFImageLoading.Config.Configuration()
+{
+    ExecuteCallbacksOnUIThread = true
+};
+ImageService.Instance.Initialize(config);
+```
+
 ## Success
 ```C#
 ImageService.Instance.LoadUrl(urlToImage)
