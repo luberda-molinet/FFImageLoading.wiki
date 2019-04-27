@@ -208,6 +208,17 @@ Same but with an ImageSource.
 For multiple items please read `ImageService` section: https://github.com/luberda-molinet/FFImageLoading/wiki/Advanced-Usage#clear-cache
 
 # Events
+
+### Note by default callbacks are executed on background thread, you can change it with a custom config: 
+
+```C#
+var config = new FFImageLoading.Config.Configuration()
+{
+    ExecuteCallbacksOnUIThread = true
+};
+ImageService.Instance.Initialize(config);
+```
+
 ### Success
 Occurs after every image loading success. Returns: original ImageSize, `LoadingResult`
 
