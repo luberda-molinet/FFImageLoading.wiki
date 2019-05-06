@@ -10,7 +10,7 @@ Welcome to the FFImageLoading wiki!
 
 - **Android, iOS, Windows Phone**
   - [Common API](https://github.com/molinch/FFImageLoading/wiki/API)
-  - [MvvmCross usage](https://github.com/molinch/FFImageLoading/wiki/MvvmCross)
+  - [MvvmCross, Native controls usage](https://github.com/luberda-molinet/FFImageLoading/wiki/MvvmCross---Native-controls)
   - [Android Specificities](https://github.com/molinch/FFImageLoading/wiki/Android-API)
   - [iOS Specificities](https://github.com/molinch/FFImageLoading/wiki/iOS-API)
   - [Windows Specificities](https://github.com/molinch/FFImageLoading/wiki/Windows-API)
