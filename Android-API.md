@@ -1,6 +1,3 @@
-# ImageViewAsync
-Unlike Picasso you cannot use FFImageLoading with standard ImageViews. Instead simply load your images into ImageViewAsync instances. Updating your code is very easy since ImageViewAsync inherits from ImageView.
-
 # ProGuard configuration file
 
 If you experience any problems add this to ProGuard configuration file:
