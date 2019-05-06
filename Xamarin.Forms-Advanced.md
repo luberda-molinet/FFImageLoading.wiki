@@ -1,5 +1,11 @@
-# IImageViewHandler to use FFImageLoading in `Xamarin.Forms.Image` views. 
+## `IImageViewHandler` / `IImageSourceHandler`
 
+You can now easily use FFImageLoading with standard views like Xamarin.Forms.Image. Just call this after `Xamarin.Forms.Init` call:
+
+- `CachedImageRenderer.InitImageViewHandler()` on Android
+- `CachedImageRenderer.InitImageSourceHandler()` on iOS / Mac and others
+
+Initial idea here:
 https://github.com/roubachof/Xamarin.Forms.ImageSourceHandlers (thanks to @roubachof)
 
 # Usage in ListView with a lot of elements and ListViewCachingStrategy.RecycleElement enabled (default)
