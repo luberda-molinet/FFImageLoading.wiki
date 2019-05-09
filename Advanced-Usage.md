@@ -51,9 +51,9 @@ try {
 # Stop pending requests
 If you want to stop pending loading requests. For example when your activity gets paused/resumed:
 ```C#
-protected override void OnPause()
+protected override void OnSleep()
 {
-	base.OnPause();
+	base.OnSleep();
 	ImageService.Instance.SetExitTasksEarly(true);
 }
 
