@@ -13,6 +13,7 @@ ImageService.Instance.Initialize(new Configuration
 });
 ```
 
+# Custom authentication / headers
 
 If your web server, or API, requires an authentication you can give it using a custom HttpClient. When your application starts add a call to Initialize (for example in AppDelegate or MainActivity):
 ```C#
