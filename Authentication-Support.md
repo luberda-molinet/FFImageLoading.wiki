@@ -1,5 +1,5 @@
 If your web server, or API, requires an authentication you can give it using a custom HttpClient. When your application starts add a call to Initialize (for example in AppDelegate or MainActivity):
-```c#
+```C#
 ImageService.Instance.Initialize(new Configuration
 {
 	HttpClient = new HttpClient(new AuthenticatedHttpImageClientHandler(_authService.GetToken))
@@ -7,7 +7,7 @@ ImageService.Instance.Initialize(new Configuration
 ```
 
 Now if you need a custom token be added to each requests:
-```c#
+```C#
 namespace MyNamespace
 {
     public class AuthenticatedHttpImageClientHandler : HttpClientHandler
@@ -27,4 +27,19 @@ namespace MyNamespace
         }
     }
 }
+```
+
+# Cookies
+
+Cookies are not enabled by default. If you want to enable it use custom config: 
+```C#
+ImageService.Instance.Initialize(new Configuration
+{
+	HttpClient = new HttpClient(new HttpClientHandler() 
+	{
+		AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate, 
+		CookieContainer = new CookieContainer(),
+		UseCookies = true
+	})
+});
 ```
