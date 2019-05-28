@@ -1,6 +1,4 @@
-See this: https://github.com/luberda-molinet/FFImageLoading/issues/441#issuecomment-271714973
-
-#iOS
+# iOS
 
 ```C#
 ImageService.Instance.Initialize(new Configuration
@@ -23,3 +21,5 @@ ImageService.Instance.Initialize(new Configuration
 	})
 });
 ```
+
+See this: https://github.com/luberda-molinet/FFImageLoading/issues/441#issuecomment-271714973
