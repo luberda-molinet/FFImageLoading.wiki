@@ -1,6 +1,6 @@
 # Cookies
 
-Cookies are not enabled by default. If you want to enable it use custom config: 
+Cookies are not enabled by default. If you want to enable them, use custom config: 
 ```C#
 ImageService.Instance.Initialize(new Configuration
 {
@@ -15,7 +15,7 @@ ImageService.Instance.Initialize(new Configuration
 
 # Custom authentication / headers
 
-If your web server, or API, requires an authentication you can give it using a custom HttpClient. When your application starts add a call to Initialize (for example in AppDelegate or MainActivity):
+If your web server or API requires authentication, you can give it using a custom HttpClient. When your application starts, add a call to Initialize (for example in AppDelegate or MainActivity):
 ```C#
 ImageService.Instance.Initialize(new Configuration
 {
@@ -23,7 +23,7 @@ ImageService.Instance.Initialize(new Configuration
 });
 ```
 
-Now if you need a custom token be added to each requests:
+Now if you need a custom token be added to each request:
 ```C#
 namespace MyNamespace
 {
