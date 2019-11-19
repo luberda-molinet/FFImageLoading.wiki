@@ -95,6 +95,15 @@ You can also load svg image from string:
 		.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(64, 0, true))
 		.Into(imageView);
 ```
+or from URL:
+
+```C#
+
+	ImageService.Instance
+		.LoadUrl("https://images/image.svg")
+		.WithCustomDataResolver(new SvgDataResolver(64, 0, true))
+		.Into(imageView);
+```
 
 ### Xamarin.iOS
 
