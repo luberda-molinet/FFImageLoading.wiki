@@ -1,1 +1,1 @@
-Authors: Fabien Molinet, Daniel Luberda, Jakub Jedryszek, Ana Mizumskaya
+Authors: Fabien Molinet, Daniel Luberda, Jakub Jedryszek
