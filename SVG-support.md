@@ -70,17 +70,31 @@ Or use a provided converter (eg. when using XAML):
 Source="{Binding SvgFileName, Converter={StaticResource SvgImageSourceConverter}}"
 ```
 
+### Xamarin Native
+
+Add `Xamarin.FFImageLoading.Svg` nuget package to platform project. 
+Use `ImageService` with svg data resolver for displaying svg images. See below for details. 
+
 ### Xamarin.Android
 
 When loading images you have to configure custom data resolver which enables SVG support:
 
 ```C#
 ImageService.Instance
-			.LoadFile("image.svg")
-			.LoadingPlaceholder("placeholder.svg")
-			.WithCustomDataResolver(new SvgDataResolver(200, 0, true))
-			.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(200, 0, true))
-			.Into(imageView);
+		.LoadFile("image.svg")
+		.LoadingPlaceholder("placeholder.svg")
+		.WithCustomDataResolver(new SvgDataResolver(200, 0, true))
+		.WithCustomLoadingPlaceholderDataResolver(new SvgDataResolver(200, 0, true))
+		.Into(imageView);
+```
+
+In xaml markup it's just simple ImageView:
+
+```XAML
+	<ImageView
+		android:id="@+id/image_view"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"/>
 ```
 
 You can also load svg image from string:
