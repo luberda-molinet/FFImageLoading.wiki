@@ -4,7 +4,7 @@ FFImageLoading for Forms provides `CachedImage` - a direct `Image` class replace
 Add the following NuGet packages to **every project** in your solution.
 
 - Xamarin.FFImageLoading
-- Xamarin.FFImageLoading.Forms,
+- Xamarin.FFImageLoading.Forms
 - Xamarin.FFImageLoading.Transformations (if you'll use transformations like `CircleTransformation`)
 - Xamarin.FFImageLoading.Svg (for SVG support)
 - Xamarin.FFImageLoading.Svg.Forms (for SVG support)
