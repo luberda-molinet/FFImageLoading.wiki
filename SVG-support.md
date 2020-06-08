@@ -80,7 +80,7 @@ On Xamarin UWP, in Release mode with .NET Native compilation activated, the func
 GetCallingAssembly() does not work because System.Reflection is altered by the Native compilation.
 
 `// example of solution:
-using System.Reflection;`
+using System.Reflection;
 // [...]
 if (Runtime.IsUWP()) {
     // this fixes the bug that GetCallingAssembly() throws an exception in Release mode for UWP
