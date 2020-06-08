@@ -73,7 +73,20 @@ Source="{Binding SvgFileName, Converter={StaticResource SvgImageSourceConverter}
 ### Xamarin Native
 
 Add `Xamarin.FFImageLoading.Svg` nuget package to platform project. 
-Use `ImageService` with svg data resolver for displaying svg images. See below for details. 
+Use `ImageService` with svg data resolver for displaying svg images. See below in the Android section for details.
+
+One Xamarin UWP, in Release mode with .NET Native compilation activated, the function SvgImageSource::FromResource() will not work for auto-detecting the calling assembly. You need to pass the assembly containing the resources as a parameter.
+
+GetCallingAssembly() does not work because System.Reflection is altered by the Native compilation.
+
+// example of solution:
+using System.Reflection;
+// [...]
+if (Runtime.IsUWP()) {
+    // this fixes the bug that GetCallingAssembly() throws an exception in Release mode for UWP
+    Assembly sourceAssembly = typeof(CurrentClassNameWithResourcesInSameAssembly).GetTypeInfo().Assembly;
+    return SvgImageSource.FromResource(resourcePath, sourceAssembly);
+}
 
 ### Xamarin.Android
 
