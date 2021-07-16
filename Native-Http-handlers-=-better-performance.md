@@ -1,24 +1,11 @@
-# iOS
+# iOS and Android
 
 ```C#
+HttpClient httpClient = new HttpClient();
+httpClient.DefaultRequestHeaders.AcceptEncoding.Add(new StringWithQualityHeaderValue("gzip"));
 ImageService.Instance.Initialize(new Configuration
 {
-	HttpClient = new HttpClient(new NSUrlSessionHandler() 
-	{
-		AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate, 
-	})
-});
-```
-
-# Android
-
-```C#
-ImageService.Instance.Initialize(new Configuration
-{
-	HttpClient = new HttpClient(new AndroidClientHandler() 
-	{
-		AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate, 
-	})
+	HttpClient = httpClient
 });
 ```
 
